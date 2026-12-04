@@ -2,10 +2,10 @@
   {
     "Ticker": "SPY",
     "Label": "S&P 500",
-    "Price": 739.27,
-    "DayChangePct": 0.06,
-    "RSI": 49.69,
-    "WeeklyRSI": 49.25
+    "Price": 739.18,
+    "DayChangePct": 0.04,
+    "RSI": 49.64,
+    "WeeklyRSI": 49.22
   },
   {
     "Ticker": "QQQ",
@@ -18,9 +18,9 @@
   {
     "Ticker": "DIA",
     "Label": "DOW",
-    "Price": 511.75,
+    "Price": 511.73,
     "DayChangePct": -0.17,
-    "RSI": 50.96,
+    "RSI": 50.95,
     "WeeklyRSI": 49.79
   },
   {
