@@ -612,7 +612,7 @@
     "ret_6m_min": -7.16
   },
   "COF": {
-    "events": 14,
+    "events": 15,
     "ret_1m_avg": 3.87,
     "ret_1m_winrate": 61.5,
     "ret_1m_min": -10.68,
@@ -648,7 +648,7 @@
     "ret_6m_min": 0.18
   },
   "CRM": {
-    "events": 21,
+    "events": 22,
     "ret_1m_avg": -2.49,
     "ret_1m_winrate": 40.0,
     "ret_1m_min": -17.31,
@@ -1249,8 +1249,8 @@
   },
   "LRCX": {
     "events": 11,
-    "ret_1m_avg": 10.67,
-    "ret_1m_winrate": 70.0,
+    "ret_1m_avg": 8.67,
+    "ret_1m_winrate": 63.6,
     "ret_1m_min": -20.37,
     "ret_3m_avg": 25.09,
     "ret_3m_winrate": 77.8,
@@ -1440,7 +1440,7 @@
     "ret_6m_min": -7.26
   },
   "MSFT": {
-    "events": 13,
+    "events": 14,
     "ret_1m_avg": 2.2,
     "ret_1m_winrate": 46.2,
     "ret_1m_min": -10.56,
@@ -1621,21 +1621,21 @@
   },
   "PBR": {
     "events": 15,
-    "ret_1m_avg": 6.16,
-    "ret_1m_winrate": 78.6,
-    "ret_1m_min": -5.75,
+    "ret_1m_avg": 4.69,
+    "ret_1m_winrate": 73.3,
+    "ret_1m_min": -15.91,
     "ret_3m_avg": 8.63,
     "ret_3m_winrate": 78.6,
     "ret_3m_min": -7.93,
-    "ret_6m_avg": 11.86,
-    "ret_6m_winrate": 81.8,
+    "ret_6m_avg": 10.28,
+    "ret_6m_winrate": 75.0,
     "ret_6m_min": -19.29
   },
   "PBR-A": {
     "events": 14,
-    "ret_1m_avg": 6.6,
-    "ret_1m_winrate": 84.6,
-    "ret_1m_min": -7.24,
+    "ret_1m_avg": 5.03,
+    "ret_1m_winrate": 78.6,
+    "ret_1m_min": -15.47,
     "ret_3m_avg": 8.92,
     "ret_3m_winrate": 69.2,
     "ret_3m_min": -4.35,
