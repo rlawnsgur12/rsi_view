@@ -4,31 +4,31 @@
     "Label": "S&P 500",
     "Price": NaN,
     "DayChangePct": NaN,
-    "RSI": 36.12,
-    "WeeklyRSI": 39.56
+    "RSI": 47.99,
+    "WeeklyRSI": 45.29
   },
   {
     "Ticker": "QQQ",
     "Label": "NASDAQ",
     "Price": NaN,
     "DayChangePct": NaN,
-    "RSI": 44.11,
-    "WeeklyRSI": 41.58
+    "RSI": 53.3,
+    "WeeklyRSI": 47.32
   },
   {
     "Ticker": "DIA",
     "Label": "DOW",
     "Price": NaN,
     "DayChangePct": NaN,
-    "RSI": 31.77,
-    "WeeklyRSI": 38.27
+    "RSI": 42.0,
+    "WeeklyRSI": 41.69
   },
   {
     "Ticker": "IWM",
     "Label": "Russell 2000",
     "Price": NaN,
     "DayChangePct": NaN,
-    "RSI": 35.71,
-    "WeeklyRSI": 39.34
+    "RSI": 44.79,
+    "WeeklyRSI": 42.63
   }
 ]
