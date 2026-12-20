@@ -3,7 +3,7 @@
     "Ticker": "NVDA",
     "Name": "NVIDIA Corporation",
     "Sector": "Semiconductors",
-    "RSI": 43.84,
+    "RSI": 46.08,
     "RSI_Series": [
       30.76,
       27.4,
@@ -34,9 +34,9 @@
       29.42,
       32.98,
       43.84,
-      43.84
+      46.08
     ],
-    "WeeklyRSI": 35.27,
+    "WeeklyRSI": 36.55,
     "WeeklyRSI_Series": [
       59.66,
       56.2,
@@ -67,15 +67,15 @@
       35.71,
       33.31,
       31.14,
-      35.27
+      36.55
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 141.22,
+    "DayChangePct": 2.5,
+    "Pos52w": 18.4,
     "VolRatio": 1.14,
     "EPS_Growth": 107.7,
     "Revenue_YoY": 103.2,
@@ -84,11 +84,11 @@
     "BT_3M_Avg": 19.64,
     "BT_3M_Win": 60.0,
     "BT_Events": 8,
-    "PER": 15.168635,
+    "PER": 14.802936,
     "PER(예상)": 8.495749,
     "PBR": 12.743188,
     "ROE": 1.17364,
-    "EPS": 9.31,
+    "EPS": 9.54,
     "EPS(예상)": 16.62243,
     "EarningsDate": "2026년 11월 17일"
   },
@@ -96,7 +96,7 @@
     "Ticker": "AAPL",
     "Name": "Apple Inc.",
     "Sector": "Consumer Electronics",
-    "RSI": 35.2,
+    "RSI": 45.36,
     "RSI_Series": [
       51.46,
       57.61,
@@ -127,9 +127,9 @@
       33.09,
       32.41,
       35.2,
-      35.2
+      45.36
     ],
-    "WeeklyRSI": 50.45,
+    "WeeklyRSI": 54.53,
     "WeeklyRSI_Series": [
       73.11,
       69.42,
@@ -160,16 +160,16 @@
       65.35,
       58.5,
       54.96,
-      50.45
+      54.53
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 3.29,
+    "Price": 337.76,
+    "DayChangePct": 2.75,
+    "Pos52w": 80.4,
+    "VolRatio": 3.31,
     "EPS_Growth": 14.1,
     "Revenue_YoY": 11.7,
     "BT_1M_Avg": 3.22,
@@ -177,11 +177,11 @@
     "BT_3M_Avg": 2.48,
     "BT_3M_Win": 46.2,
     "BT_Events": 13,
-    "PER": 37.612476,
+    "PER": 36.59372,
     "PER(예상)": 31.945704,
     "PBR": 43.791004,
     "ROE": 1.42257,
-    "EPS": 8.98,
+    "EPS": 9.23,
     "EPS(예상)": 10.57294,
     "EarningsDate": "2026년 11월 2일"
   },
@@ -189,7 +189,7 @@
     "Ticker": "GOOGL",
     "Name": "Alphabet Inc.",
     "Sector": "Internet Content & Information",
-    "RSI": 47.72,
+    "RSI": 49.41,
     "RSI_Series": [
       29.92,
       32.88,
@@ -220,9 +220,9 @@
       34.08,
       37.13,
       47.72,
-      47.72
+      49.41
     ],
-    "WeeklyRSI": 40.28,
+    "WeeklyRSI": 41.11,
     "WeeklyRSI_Series": [
       66.95,
       62.3,
@@ -253,16 +253,16 @@
       36.36,
       40.01,
       36.44,
-      40.28
+      41.11
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.51,
+    "Price": 282.49,
+    "DayChangePct": 0.92,
+    "Pos52w": 15.7,
+    "VolRatio": 1.56,
     "EPS_Growth": -26.2,
     "Revenue_YoY": 24.7,
     "BT_1M_Avg": 2.94,
@@ -282,7 +282,7 @@
     "Ticker": "GOOG",
     "Name": "Alphabet Inc.",
     "Sector": "Internet Content & Information",
-    "RSI": 46.76,
+    "RSI": 49.06,
     "RSI_Series": [
       29.95,
       31.91,
@@ -313,9 +313,9 @@
       33.07,
       35.95,
       46.76,
-      46.76
+      49.06
     ],
-    "WeeklyRSI": 39.24,
+    "WeeklyRSI": 40.37,
     "WeeklyRSI_Series": [
       66.41,
       62.15,
@@ -346,16 +346,16 @@
       35.64,
       39.1,
       35.37,
-      39.24
+      40.37
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.98,
+    "Price": 278.61,
+    "DayChangePct": 1.21,
+    "Pos52w": 15.3,
+    "VolRatio": 2.05,
     "EPS_Growth": -26.2,
     "Revenue_YoY": 24.7,
     "BT_1M_Avg": 2.67,
@@ -375,7 +375,7 @@
     "Ticker": "MSFT",
     "Name": "Microsoft Corporation",
     "Sector": "Software - Infrastructure",
-    "RSI": 37.1,
+    "RSI": 43.16,
     "RSI_Series": [
       52.14,
       57.46,
@@ -406,9 +406,9 @@
       27.77,
       27.77,
       37.1,
-      37.1
+      43.16
     ],
-    "WeeklyRSI": 40.62,
+    "WeeklyRSI": 44.08,
     "WeeklyRSI_Series": [
       56.26,
       47.15,
@@ -439,16 +439,16 @@
       52.57,
       42.7,
       40.76,
-      40.62
+      44.08
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.18,
+    "Price": 452.15,
+    "DayChangePct": 2.95,
+    "Pos52w": 49.0,
+    "VolRatio": 2.2,
     "EPS_Growth": 32.3,
     "Revenue_YoY": 18.8,
     "BT_1M_Avg": 1.81,
@@ -468,7 +468,7 @@
     "Ticker": "AMZN",
     "Name": "Amazon.com, Inc.",
     "Sector": "Internet Retail",
-    "RSI": 53.32,
+    "RSI": 57.08,
     "RSI_Series": [
       54.22,
       59.23,
@@ -499,9 +499,9 @@
       45.53,
       45.05,
       53.32,
-      53.32
+      57.08
     ],
-    "WeeklyRSI": 53.43,
+    "WeeklyRSI": 55.39,
     "WeeklyRSI_Series": [
       65.7,
       52.96,
@@ -532,15 +532,15 @@
       51.14,
       51.3,
       50.34,
-      53.43
+      55.39
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 264.38,
+    "DayChangePct": 1.91,
+    "Pos52w": 75.0,
     "VolRatio": 2.06,
     "EPS_Growth": -3.1,
     "Revenue_YoY": 12.1,
@@ -561,7 +561,7 @@
     "Ticker": "TSM",
     "Name": "Taiwan Semiconductor Manufacturing Company Limited",
     "Sector": "Semiconductors",
-    "RSI": 49.99,
+    "RSI": 49.39,
     "RSI_Series": [
       36.25,
       41.24,
@@ -592,9 +592,9 @@
       36.17,
       42.31,
       49.99,
-      49.99
+      49.39
     ],
-    "WeeklyRSI": 43.92,
+    "WeeklyRSI": 43.52,
     "WeeklyRSI_Series": [
       73.12,
       71.47,
@@ -625,15 +625,15 @@
       41.38,
       42.46,
       38.33,
-      43.92
+      43.52
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 355.06,
+    "DayChangePct": -0.56,
+    "Pos52w": 32.5,
     "VolRatio": 0.78,
     "EPS_Growth": 68.7,
     "Revenue_YoY": 50.9,
@@ -642,11 +642,11 @@
     "BT_3M_Avg": 17.27,
     "BT_3M_Win": 66.7,
     "BT_Events": 14,
-    "PER": 23.011017,
+    "PER": 23.146023,
     "PER(예상)": 15.157615,
     "PBR": 68.20051,
     "ROE": 0.4186,
-    "EPS": 15.43,
+    "EPS": 15.34,
     "EPS(예상)": 23.42453,
     "EarningsDate": "2026년 10월 15일"
   },
@@ -654,7 +654,7 @@
     "Ticker": "META",
     "Name": "Meta Platforms, Inc.",
     "Sector": "Internet Content & Information",
-    "RSI": 63.36,
+    "RSI": 64.84,
     "RSI_Series": [
       36.73,
       46.49,
@@ -685,9 +685,9 @@
       54.09,
       58.5,
       63.36,
-      63.36
+      64.84
     ],
-    "WeeklyRSI": 56.92,
+    "WeeklyRSI": 57.68,
     "WeeklyRSI_Series": [
       49.37,
       44.42,
@@ -718,15 +718,15 @@
       49.6,
       49.26,
       55.42,
-      56.92
+      57.68
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 712.46,
+    "DayChangePct": 1.23,
+    "Pos52w": 74.0,
     "VolRatio": 1.25,
     "EPS_Growth": 264.8,
     "Revenue_YoY": 26.1,
@@ -747,7 +747,7 @@
     "Ticker": "AVGO",
     "Name": "Broadcom Inc.",
     "Sector": "Semiconductors",
-    "RSI": 67.05,
+    "RSI": 67.48,
     "RSI_Series": [
       32.61,
       44.67,
@@ -778,9 +778,9 @@
       56.96,
       60.13,
       67.05,
-      67.05
+      67.48
     ],
-    "WeeklyRSI": 57.06,
+    "WeeklyRSI": 57.35,
     "WeeklyRSI_Series": [
       69.57,
       53.47,
@@ -811,16 +811,16 @@
       42.69,
       43.76,
       50.63,
-      57.06
+      57.35
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.89,
+    "Price": 391.05,
+    "DayChangePct": 0.51,
+    "Pos52w": 52.1,
+    "VolRatio": 2.93,
     "EPS_Growth": 84.5,
     "Revenue_YoY": 96.7,
     "BT_1M_Avg": 10.15,
@@ -840,7 +840,7 @@
     "Ticker": "TSLA",
     "Name": "Tesla, Inc.",
     "Sector": "Auto Manufacturers",
-    "RSI": 49.41,
+    "RSI": 55.33,
     "RSI_Series": [
       42.39,
       49.94,
@@ -871,9 +871,9 @@
       45.36,
       44.5,
       49.41,
-      49.41
+      55.33
     ],
-    "WeeklyRSI": 50.1,
+    "WeeklyRSI": 52.42,
     "WeeklyRSI_Series": [
       57.66,
       47.22,
@@ -904,16 +904,16 @@
       54.16,
       55.71,
       46.01,
-      50.1
+      52.42
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.58,
+    "Price": 393.33,
+    "DayChangePct": 4.6,
+    "Pos52w": 47.6,
+    "VolRatio": 1.59,
     "EPS_Growth": -43.6,
     "Revenue_YoY": -0.2,
     "BT_1M_Avg": 2.64,
@@ -933,7 +933,7 @@
     "Ticker": "BRK-A",
     "Name": "Berkshire Hathaway Inc.",
     "Sector": "Insurance - Diversified",
-    "RSI": 49.98,
+    "RSI": 55.93,
     "RSI_Series": [
       73.28,
       71.04,
@@ -964,9 +964,9 @@
       37.45,
       42.89,
       49.98,
-      49.98
+      55.93
     ],
-    "WeeklyRSI": 61.84,
+    "WeeklyRSI": 63.91,
     "WeeklyRSI_Series": [
       43.48,
       51.75,
@@ -997,16 +997,16 @@
       69.89,
       69.95,
       60.19,
-      61.84
+      63.91
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.89,
+    "Price": 863237.0,
+    "DayChangePct": 1.49,
+    "Pos52w": 83.9,
+    "VolRatio": 1.94,
     "EPS_Growth": -27.6,
     "Revenue_YoY": 11.2,
     "BT_1M_Avg": 1.43,
@@ -1014,11 +1014,11 @@
     "BT_3M_Avg": 5.04,
     "BT_3M_Win": 66.7,
     "BT_Events": 9,
-    "PER": 16.105312,
+    "PER": 15.868993,
     "PER(예상)": 26.042223,
     "PBR": 1.6092768,
     "ROE": 0.10574,
-    "EPS": 53599.52,
+    "EPS": 54397.72,
     "EPS(예상)": 33147.594,
     "EarningsDate": "2026년 11월 7일"
   },
@@ -1026,7 +1026,7 @@
     "Ticker": "BRK-B",
     "Name": "Berkshire Hathaway Inc.",
     "Sector": "Insurance - Diversified",
-    "RSI": 49.77,
+    "RSI": 56.82,
     "RSI_Series": [
       73.6,
       75.26,
@@ -1057,9 +1057,9 @@
       37.82,
       41.98,
       49.77,
-      49.77
+      56.82
     ],
-    "WeeklyRSI": 61.71,
+    "WeeklyRSI": 64.03,
     "WeeklyRSI_Series": [
       44.17,
       51.41,
@@ -1090,16 +1090,16 @@
       69.57,
       69.82,
       60.11,
-      61.71
+      64.03
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 5.32,
+    "Price": 576.17,
+    "DayChangePct": 1.69,
+    "Pos52w": 84.4,
+    "VolRatio": 5.33,
     "EPS_Growth": -27.6,
     "Revenue_YoY": 11.2,
     "BT_1M_Avg": 2.06,
@@ -1107,11 +1107,11 @@
     "BT_3M_Avg": 4.02,
     "BT_3M_Win": 63.6,
     "BT_Events": 11,
-    "PER": 16.125664,
+    "PER": 15.85498,
     "PER(예상)": 25.252207,
     "PBR": 0.0010741163,
     "ROE": 0.10574,
-    "EPS": 35.73,
+    "EPS": 36.34,
     "EPS(예상)": 22.81662,
     "EarningsDate": "2026년 11월 7일"
   },
@@ -1119,7 +1119,7 @@
     "Ticker": "WMT",
     "Name": "Walmart Inc.",
     "Sector": "Discount Stores",
-    "RSI": 36.42,
+    "RSI": 42.44,
     "RSI_Series": [
       63.58,
       63.79,
@@ -1150,9 +1150,9 @@
       35.63,
       33.75,
       36.42,
-      36.42
+      42.44
     ],
-    "WeeklyRSI": 51.23,
+    "WeeklyRSI": 53.1,
     "WeeklyRSI_Series": [
       44.5,
       47.95,
@@ -1183,15 +1183,15 @@
       68.55,
       59.33,
       56.03,
-      51.23
+      53.1
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 121.78,
+    "DayChangePct": 1.38,
+    "Pos52w": 59.5,
     "VolRatio": 2.8,
     "EPS_Growth": -19.5,
     "Revenue_YoY": 5.2,
@@ -1212,7 +1212,7 @@
     "Ticker": "LLY",
     "Name": "Eli Lilly and Company",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 39.72,
+    "RSI": 37.99,
     "RSI_Series": [
       61.14,
       67.85,
@@ -1243,9 +1243,9 @@
       43.63,
       40.77,
       39.72,
-      39.72
+      37.99
     ],
-    "WeeklyRSI": 55.71,
+    "WeeklyRSI": 54.95,
     "WeeklyRSI_Series": [
       63.27,
       65.13,
@@ -1276,16 +1276,16 @@
       62.64,
       64.28,
       59.88,
-      55.71
+      54.95
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.83,
+    "Price": 1315.0,
+    "DayChangePct": -0.75,
+    "Pos52w": 74.3,
+    "VolRatio": 1.89,
     "EPS_Growth": 16.3,
     "Revenue_YoY": 38.6,
     "BT_1M_Avg": 5.31,
@@ -1293,11 +1293,11 @@
     "BT_3M_Avg": 22.24,
     "BT_3M_Win": 87.5,
     "BT_Events": 8,
-    "PER": 42.68095,
+    "PER": 43.00196,
     "PER(예상)": 25.731087,
     "PBR": 29.10129,
     "ROE": 0.86024004,
-    "EPS": 30.81,
+    "EPS": 30.58,
     "EPS(예상)": 51.1055,
     "EarningsDate": "2026년 10월 29일"
   },
@@ -1305,7 +1305,7 @@
     "Ticker": "JPM",
     "Name": "JPMorgan Chase & Co.",
     "Sector": "Banks - Diversified",
-    "RSI": 37.15,
+    "RSI": 40.76,
     "RSI_Series": [
       46.49,
       52.68,
@@ -1336,9 +1336,9 @@
       23.7,
       25.97,
       37.15,
-      37.15
+      40.76
     ],
-    "WeeklyRSI": 37.81,
+    "WeeklyRSI": 39.16,
     "WeeklyRSI_Series": [
       48.48,
       54.52,
@@ -1369,15 +1369,15 @@
       45.63,
       43.67,
       38.46,
-      37.81
+      39.16
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 304.23,
+    "DayChangePct": 1.11,
+    "Pos52w": 28.8,
     "VolRatio": 1.71,
     "EPS_Growth": 9.9,
     "Revenue_YoY": 10.2,
@@ -1386,11 +1386,11 @@
     "BT_3M_Avg": 9.27,
     "BT_3M_Win": 50.0,
     "BT_Events": 11,
-    "PER": 12.761326,
+    "PER": 12.6236515,
     "PER(예상)": 11.872517,
     "PBR": 2.2995987,
     "ROE": 0.18013,
-    "EPS": 23.84,
+    "EPS": 24.1,
     "EPS(예상)": 25.62473,
     "EarningsDate": "2027년 1월 14일"
   },
@@ -1398,7 +1398,7 @@
     "Ticker": "XOM",
     "Name": "Exxon Mobil Corporation",
     "Sector": "Oil & Gas Integrated",
-    "RSI": 33.41,
+    "RSI": 41.9,
     "RSI_Series": [
       39.36,
       38.15,
@@ -1429,9 +1429,9 @@
       24.93,
       25.61,
       33.41,
-      33.41
+      41.9
     ],
-    "WeeklyRSI": 43.61,
+    "WeeklyRSI": 46.2,
     "WeeklyRSI_Series": [
       51.43,
       54.4,
@@ -1462,16 +1462,16 @@
       49.59,
       50.94,
       44.97,
-      43.61
+      46.2
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.6,
+    "Price": 154.31,
+    "DayChangePct": 2.78,
+    "Pos52w": 52.0,
+    "VolRatio": 2.61,
     "EPS_Growth": 111.4,
     "Revenue_YoY": 32.6,
     "BT_1M_Avg": 8.35,
@@ -1479,19 +1479,19 @@
     "BT_3M_Avg": 10.89,
     "BT_3M_Win": 100.0,
     "BT_Events": 6,
-    "PER": 15.875514,
-    "PER(예상)": 12.6503725,
+    "PER": 15.446446,
+    "PER(예상)": 12.666986,
     "PBR": 2.3682797,
     "ROE": 0.15528,
-    "EPS": 9.72,
-    "EPS(예상)": 12.19806,
+    "EPS": 9.99,
+    "EPS(예상)": 12.18206,
     "EarningsDate": "2026년 10월 30일"
   },
   {
     "Ticker": "V",
     "Name": "Visa Inc.",
     "Sector": "Credit Services",
-    "RSI": 50.79,
+    "RSI": 54.33,
     "RSI_Series": [
       63.28,
       62.85,
@@ -1522,9 +1522,9 @@
       45.22,
       46.87,
       50.79,
-      50.79
+      54.33
     ],
-    "WeeklyRSI": 65.22,
+    "WeeklyRSI": 67.72,
     "WeeklyRSI_Series": [
       51.59,
       50.1,
@@ -1555,15 +1555,15 @@
       68.93,
       69.26,
       68.4,
-      65.22
+      67.72
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 428.21,
+    "DayChangePct": 1.08,
+    "Pos52w": 90.5,
     "VolRatio": 2.05,
     "EPS_Growth": 21.9,
     "Revenue_YoY": 13.2,
@@ -1584,7 +1584,7 @@
     "Ticker": "JNJ",
     "Name": "Johnson & Johnson",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 33.79,
+    "RSI": 35.81,
     "RSI_Series": [
       59.37,
       63.6,
@@ -1615,9 +1615,9 @@
       36.09,
       34.27,
       33.79,
-      33.79
+      35.81
     ],
-    "WeeklyRSI": 46.27,
+    "WeeklyRSI": 46.81,
     "WeeklyRSI_Series": [
       51.75,
       56.6,
@@ -1648,16 +1648,16 @@
       58.02,
       53.94,
       48.9,
-      46.27
+      46.81
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.89,
+    "Price": 254.11,
+    "DayChangePct": 0.47,
+    "Pos52w": 59.5,
+    "VolRatio": 1.95,
     "EPS_Growth": -95.9,
     "Revenue_YoY": 5.9,
     "BT_1M_Avg": -0.78,
@@ -1665,11 +1665,11 @@
     "BT_3M_Avg": 4.76,
     "BT_3M_Win": 72.7,
     "BT_Events": 23,
-    "PER": 38.55994,
+    "PER": 38.385197,
     "PER(예상)": 22.58605,
     "PBR": 7.50251,
     "ROE": 0.20018,
-    "EPS": 6.59,
+    "EPS": 6.62,
     "EPS(예상)": 11.25075,
     "EarningsDate": "2027년 1월 26일"
   },
@@ -1677,7 +1677,7 @@
     "Ticker": "ASML",
     "Name": "ASML Holding N.V.",
     "Sector": "Semiconductor Equipment & Materials",
-    "RSI": 52.48,
+    "RSI": 55.69,
     "RSI_Series": [
       34.62,
       42.97,
@@ -1708,9 +1708,9 @@
       39.71,
       46.14,
       52.48,
-      52.48
+      55.69
     ],
-    "WeeklyRSI": 42.93,
+    "WeeklyRSI": 45.0,
     "WeeklyRSI_Series": [
       67.26,
       68.46,
@@ -1741,15 +1741,15 @@
       38.32,
       38.23,
       37.84,
-      42.93
+      45.0
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 1434.43,
+    "DayChangePct": 2.74,
+    "Pos52w": 40.5,
     "VolRatio": 1.43,
     "EPS_Growth": 135.9,
     "Revenue_YoY": 55.2,
@@ -1770,7 +1770,7 @@
     "Ticker": "MU",
     "Name": "Micron Technology, Inc.",
     "Sector": "Semiconductors",
-    "RSI": 60.25,
+    "RSI": 54.7,
     "RSI_Series": [
       31.27,
       36.36,
@@ -1801,9 +1801,9 @@
       50.42,
       55.72,
       60.25,
-      60.25
+      54.7
     ],
-    "WeeklyRSI": 52.56,
+    "WeeklyRSI": 49.97,
     "WeeklyRSI_Series": [
       87.21,
       75.14,
@@ -1834,28 +1834,28 @@
       41.18,
       45.69,
       47.3,
-      52.56
+      49.97
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.69,
-    "EPS_Growth": 1059.5,
-    "Revenue_YoY": 379.3,
+    "Price": 806.37,
+    "DayChangePct": -6.22,
+    "Pos52w": 54.5,
+    "VolRatio": 1.7,
+    "EPS_Growth": 795.4,
+    "Revenue_YoY": 366.3,
     "BT_1M_Avg": 4.48,
     "BT_1M_Win": 62.5,
     "BT_3M_Avg": 10.31,
     "BT_3M_Win": 71.4,
     "BT_Events": 9,
-    "PER": 7.2737684,
+    "PER": 7.755795,
     "PER(예상)": 3.913576,
-    "PBR": 6.5906825,
-    "ROE": 0.8826,
-    "EPS": 110.86,
+    "PBR": 4.964385,
+    "ROE": 1.04476,
+    "EPS": 103.97,
     "EPS(예상)": 206.0443,
     "EarningsDate": "2026년 12월 17일"
   },
@@ -1863,7 +1863,7 @@
     "Ticker": "MA",
     "Name": "Mastercard Incorporated",
     "Sector": "Credit Services",
-    "RSI": 46.18,
+    "RSI": 51.32,
     "RSI_Series": [
       63.92,
       64.84,
@@ -1894,9 +1894,9 @@
       42.64,
       44.29,
       46.18,
-      46.18
+      51.32
     ],
-    "WeeklyRSI": 61.43,
+    "WeeklyRSI": 64.18,
     "WeeklyRSI_Series": [
       40.82,
       39.95,
@@ -1927,15 +1927,15 @@
       68.35,
       68.51,
       66.32,
-      61.43
+      64.18
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 654.8,
+    "DayChangePct": 1.4,
+    "Pos52w": 87.4,
     "VolRatio": 2.7,
     "EPS_Growth": 21.7,
     "Revenue_YoY": 14.0,
@@ -1956,7 +1956,7 @@
     "Ticker": "COST",
     "Name": "Costco Wholesale Corporation",
     "Sector": "Discount Stores",
-    "RSI": 36.01,
+    "RSI": 44.72,
     "RSI_Series": [
       67.33,
       69.58,
@@ -1987,9 +1987,9 @@
       32.41,
       33.18,
       36.01,
-      36.01
+      44.72
     ],
-    "WeeklyRSI": 52.65,
+    "WeeklyRSI": 56.59,
     "WeeklyRSI_Series": [
       45.7,
       48.29,
@@ -2020,16 +2020,16 @@
       70.89,
       71.69,
       58.19,
-      52.65
+      56.59
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.06,
+    "Price": 1041.02,
+    "DayChangePct": 2.09,
+    "Pos52w": 70.1,
+    "VolRatio": 2.12,
     "EPS_Growth": 25.8,
     "Revenue_YoY": 12.6,
     "BT_1M_Avg": 3.72,
@@ -2037,19 +2037,19 @@
     "BT_3M_Avg": 8.62,
     "BT_3M_Win": 70.0,
     "BT_Events": 10,
-    "PER": 47.49179,
-    "PER(예상)": 41.48391,
+    "PER": 46.51564,
+    "PER(예상)": 41.533993,
     "PBR": 19.35845,
     "ROE": 0.35958,
-    "EPS": 21.92,
-    "EPS(예상)": 25.09455,
+    "EPS": 22.38,
+    "EPS(예상)": 25.06429,
     "EarningsDate": "2027년 3월 4일"
   },
   {
     "Ticker": "ORCL",
     "Name": "Oracle Corporation",
     "Sector": "Software - Infrastructure",
-    "RSI": 58.99,
+    "RSI": 59.31,
     "RSI_Series": [
       38.56,
       41.87,
@@ -2080,9 +2080,9 @@
       49.49,
       53.11,
       58.99,
-      58.99
+      59.31
     ],
-    "WeeklyRSI": 44.84,
+    "WeeklyRSI": 45.01,
     "WeeklyRSI_Series": [
       63.64,
       59.0,
@@ -2113,15 +2113,15 @@
       36.95,
       34.38,
       34.29,
-      44.84
+      45.01
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 120.46,
+    "DayChangePct": 0.37,
+    "Pos52w": 17.8,
     "VolRatio": 1.12,
     "EPS_Growth": -24.8,
     "Revenue_YoY": 37.6,
@@ -2130,11 +2130,11 @@
     "BT_3M_Avg": 2.28,
     "BT_3M_Win": 52.6,
     "BT_Events": 19,
-    "PER": 20.556313,
+    "PER": 20.486395,
     "PER(예상)": 11.098714,
     "PBR": 4.9569974,
     "ROE": 0.31636,
-    "EPS": 5.86,
+    "EPS": 5.88,
     "EPS(예상)": 10.85351,
     "EarningsDate": "2026년 12월 14일"
   },
@@ -2142,7 +2142,7 @@
     "Ticker": "ABBV",
     "Name": "AbbVie Inc.",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 45.98,
+    "RSI": 46.4,
     "RSI_Series": [
       59.68,
       61.36,
@@ -2173,9 +2173,9 @@
       39.85,
       45.46,
       45.98,
-      45.98
+      46.4
     ],
-    "WeeklyRSI": 60.73,
+    "WeeklyRSI": 60.95,
     "WeeklyRSI_Series": [
       52.48,
       58.3,
@@ -2206,15 +2206,15 @@
       66.84,
       65.01,
       65.54,
-      60.73
+      60.95
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 285.17,
+    "DayChangePct": 0.1,
+    "Pos52w": 84.1,
     "VolRatio": 1.82,
     "EPS_Growth": 2282.1,
     "Revenue_YoY": 10.3,
@@ -2235,7 +2235,7 @@
     "Ticker": "NFLX",
     "Name": "Netflix, Inc.",
     "Sector": "Entertainment",
-    "RSI": 48.77,
+    "RSI": 52.4,
     "RSI_Series": [
       39.68,
       41.59,
@@ -2266,9 +2266,9 @@
       41.5,
       45.52,
       48.77,
-      48.77
+      52.4
     ],
-    "WeeklyRSI": 37.72,
+    "WeeklyRSI": 38.69,
     "WeeklyRSI_Series": [
       40.75,
       37.54,
@@ -2299,16 +2299,16 @@
       35.47,
       33.01,
       39.03,
-      37.72
+      38.69
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.15,
+    "Price": 61.53,
+    "DayChangePct": 1.74,
+    "Pos52w": 9.5,
+    "VolRatio": 2.17,
     "EPS_Growth": 47.5,
     "Revenue_YoY": 11.8,
     "BT_1M_Avg": 3.1,
@@ -2316,11 +2316,11 @@
     "BT_3M_Avg": 9.87,
     "BT_3M_Win": 68.4,
     "BT_Events": 20,
-    "PER": 17.783236,
+    "PER": 17.480114,
     "PER(예상)": 16.37538,
     "PBR": 8.627314,
     "ROE": 0.53463,
-    "EPS": 3.46,
+    "EPS": 3.52,
     "EPS(예상)": 3.75747,
     "EarningsDate": "2027년 1월 21일"
   },
@@ -2328,7 +2328,7 @@
     "Ticker": "PG",
     "Name": "The Procter & Gamble Company",
     "Sector": "Household & Personal Products",
-    "RSI": 52.5,
+    "RSI": 58.89,
     "RSI_Series": [
       63.75,
       67.43,
@@ -2359,9 +2359,9 @@
       52.82,
       55.46,
       52.5,
-      52.5
+      58.89
     ],
-    "WeeklyRSI": 70.21,
+    "WeeklyRSI": 73.55,
     "WeeklyRSI_Series": [
       42.99,
       47.43,
@@ -2392,15 +2392,15 @@
       76.71,
       78.64,
       72.6,
-      70.21
+      73.55
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 174.28,
+    "DayChangePct": 1.38,
+    "Pos52w": 90.3,
     "VolRatio": 2.92,
     "EPS_Growth": 0.8,
     "Revenue_YoY": 4.0,
@@ -2409,11 +2409,11 @@
     "BT_3M_Avg": 5.71,
     "BT_3M_Win": 76.5,
     "BT_Events": 17,
-    "PER": 26.246988,
+    "PER": 25.895988,
     "PER(예상)": 23.427029,
     "PBR": 7.4323,
     "ROE": 0.29609,
-    "EPS": 6.64,
+    "EPS": 6.73,
     "EPS(예상)": 7.43927,
     "EarningsDate": "2027년 1월 22일"
   },
@@ -2421,7 +2421,7 @@
     "Ticker": "HD",
     "Name": "The Home Depot, Inc.",
     "Sector": "Home Improvement Retail",
-    "RSI": 38.32,
+    "RSI": 40.75,
     "RSI_Series": [
       64.16,
       68.21,
@@ -2452,9 +2452,9 @@
       37.69,
       36.51,
       38.32,
-      38.32
+      40.75
     ],
-    "WeeklyRSI": 48.97,
+    "WeeklyRSI": 49.64,
     "WeeklyRSI_Series": [
       40.32,
       38.56,
@@ -2485,16 +2485,16 @@
       61.0,
       58.82,
       54.58,
-      48.97
+      49.64
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.81,
+    "Price": 332.2,
+    "DayChangePct": 0.63,
+    "Pos52w": 45.7,
+    "VolRatio": 1.83,
     "EPS_Growth": 2.8,
     "Revenue_YoY": 4.9,
     "BT_1M_Avg": 1.05,
@@ -2514,7 +2514,7 @@
     "Ticker": "CVX",
     "Name": "Chevron Corporation",
     "Sector": "Oil & Gas Integrated",
-    "RSI": 34.73,
+    "RSI": 41.0,
     "RSI_Series": [
       40.59,
       38.81,
@@ -2545,9 +2545,9 @@
       24.58,
       27.37,
       34.73,
-      34.73
+      41.0
     ],
-    "WeeklyRSI": 45.82,
+    "WeeklyRSI": 47.81,
     "WeeklyRSI_Series": [
       51.61,
       54.75,
@@ -2578,16 +2578,16 @@
       54.06,
       53.98,
       46.66,
-      45.82
+      47.81
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.53,
+    "Price": 200.57,
+    "DayChangePct": 1.95,
+    "Pos52w": 59.1,
+    "VolRatio": 2.57,
     "EPS_Growth": 178.0,
     "Revenue_YoY": 34.8,
     "BT_1M_Avg": 6.09,
@@ -2607,7 +2607,7 @@
     "Ticker": "GE",
     "Name": "GE Aerospace",
     "Sector": "Aerospace & Defense",
-    "RSI": 51.27,
+    "RSI": 54.98,
     "RSI_Series": [
       56.68,
       62.02,
@@ -2638,9 +2638,9 @@
       49.48,
       44.79,
       51.27,
-      51.27
+      54.98
     ],
-    "WeeklyRSI": 51.79,
+    "WeeklyRSI": 54.07,
     "WeeklyRSI_Series": [
       57.47,
       58.54,
@@ -2671,16 +2671,16 @@
       50.35,
       53.85,
       56.26,
-      51.79
+      54.07
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.71,
+    "Price": 339.44,
+    "DayChangePct": 2.29,
+    "Pos52w": 58.8,
+    "VolRatio": 1.84,
     "EPS_Growth": 8.9,
     "Revenue_YoY": 15.9,
     "BT_1M_Avg": 7.01,
@@ -2688,11 +2688,11 @@
     "BT_3M_Avg": 16.71,
     "BT_3M_Win": 91.7,
     "BT_Events": 13,
-    "PER": 38.793144,
+    "PER": 37.926258,
     "PER(예상)": 36.396584,
     "PBR": 20.018873,
     "ROE": 0.50165004,
-    "EPS": 8.75,
+    "EPS": 8.95,
     "EPS(예상)": 9.32615,
     "EarningsDate": "2027년 1월 21일"
   },
@@ -2700,7 +2700,7 @@
     "Ticker": "BAC",
     "Name": "Bank of America Corporation",
     "Sector": "Banks - Diversified",
-    "RSI": 40.45,
+    "RSI": 43.92,
     "RSI_Series": [
       34.47,
       42.24,
@@ -2731,9 +2731,9 @@
       21.97,
       28.31,
       40.45,
-      40.45
+      43.92
     ],
-    "WeeklyRSI": 34.41,
+    "WeeklyRSI": 35.71,
     "WeeklyRSI_Series": [
       50.81,
       55.81,
@@ -2764,16 +2764,16 @@
       37.89,
       34.2,
       32.02,
-      34.41
+      35.71
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.89,
+    "Price": 46.56,
+    "DayChangePct": 0.98,
+    "Pos52w": 13.9,
+    "VolRatio": 1.9,
     "EPS_Growth": -12.5,
     "Revenue_YoY": 3.4,
     "BT_1M_Avg": -1.7,
@@ -2793,7 +2793,7 @@
     "Ticker": "KO",
     "Name": "The Coca-Cola Company",
     "Sector": "Beverages - Non-Alcoholic",
-    "RSI": 38.94,
+    "RSI": 42.46,
     "RSI_Series": [
       64.22,
       65.3,
@@ -2824,9 +2824,9 @@
       41.02,
       40.3,
       38.94,
-      38.94
+      42.46
     ],
-    "WeeklyRSI": 56.37,
+    "WeeklyRSI": 57.75,
     "WeeklyRSI_Series": [
       58.05,
       59.09,
@@ -2857,15 +2857,15 @@
       68.13,
       63.62,
       59.73,
-      56.37
+      57.75
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 93.38,
+    "DayChangePct": 0.64,
+    "Pos52w": 78.4,
     "VolRatio": 1.99,
     "EPS_Growth": 8.3,
     "Revenue_YoY": 7.4,
@@ -2886,7 +2886,7 @@
     "Ticker": "CAT",
     "Name": "Caterpillar Inc.",
     "Sector": "Farm & Heavy Construction Machinery",
-    "RSI": 48.52,
+    "RSI": 48.91,
     "RSI_Series": [
       21.07,
       32.65,
@@ -2917,9 +2917,9 @@
       35.87,
       41.27,
       48.52,
-      48.52
+      48.91
     ],
-    "WeeklyRSI": 37.58,
+    "WeeklyRSI": 37.75,
     "WeeklyRSI_Series": [
       74.52,
       76.76,
@@ -2950,36 +2950,36 @@
       33.46,
       36.5,
       32.81,
-      37.58
+      37.75
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 571.11,
+    "DayChangePct": 0.26,
+    "Pos52w": 11.1,
     "VolRatio": 1.75,
     "EPS_Growth": 46.1,
     "Revenue_YoY": 17.3,
-    "BT_1M_Avg": NaN,
-    "BT_1M_Win": 75.0,
+    "BT_1M_Avg": 2.46,
+    "BT_1M_Win": 80.0,
     "BT_3M_Avg": 10.68,
     "BT_3M_Win": 68.8,
     "BT_Events": 20,
-    "PER": 22.41405,
-    "PER(예상)": 17.76932,
+    "PER": 22.352642,
+    "PER(예상)": 17.74192,
     "PBR": 12.164735,
     "ROE": 0.56135,
-    "EPS": 25.48,
-    "EPS(예상)": 32.14023,
+    "EPS": 25.55,
+    "EPS(예상)": 32.18986,
     "EarningsDate": "2027년 2월 2일"
   },
   {
     "Ticker": "PLTR",
     "Name": "Palantir Technologies Inc.",
     "Sector": "Software - Infrastructure",
-    "RSI": 62.96,
+    "RSI": 67.6,
     "RSI_Series": [
       31.17,
       39.4,
@@ -3010,9 +3010,9 @@
       51.78,
       55.56,
       62.96,
-      62.96
+      67.6
     ],
-    "WeeklyRSI": 57.7,
+    "WeeklyRSI": 59.85,
     "WeeklyRSI_Series": [
       53.23,
       44.95,
@@ -3043,15 +3043,15 @@
       51.79,
       53.28,
       53.8,
-      57.7
+      59.85
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 204.26,
+    "DayChangePct": 4.86,
+    "Pos52w": 91.9,
     "VolRatio": 2.08,
     "EPS_Growth": 144.4,
     "Revenue_YoY": 95.9,
@@ -3072,7 +3072,7 @@
     "Ticker": "AMD",
     "Name": "Advanced Micro Devices, Inc.",
     "Sector": "Semiconductors",
-    "RSI": 56.93,
+    "RSI": 57.64,
     "RSI_Series": [
       38.41,
       47.67,
@@ -3103,9 +3103,9 @@
       43.04,
       49.62,
       56.93,
-      56.93
+      57.64
     ],
-    "WeeklyRSI": 53.13,
+    "WeeklyRSI": 53.6,
     "WeeklyRSI_Series": [
       82.54,
       72.13,
@@ -3136,15 +3136,15 @@
       44.69,
       47.5,
       44.67,
-      53.13
+      53.6
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 512.84,
+    "DayChangePct": 1.12,
+    "Pos52w": 69.0,
     "VolRatio": 1.02,
     "EPS_Growth": 93.8,
     "Revenue_YoY": 44.7,
@@ -3165,7 +3165,7 @@
     "Ticker": "AZN",
     "Name": "AstraZeneca PLC",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 40.97,
+    "RSI": 37.94,
     "RSI_Series": [
       68.74,
       71.2,
@@ -3196,9 +3196,9 @@
       41.59,
       36.83,
       40.97,
-      40.97
+      37.94
     ],
-    "WeeklyRSI": 49.64,
+    "WeeklyRSI": 48.26,
     "WeeklyRSI_Series": [
       49.55,
       49.77,
@@ -3229,15 +3229,15 @@
       55.97,
       58.9,
       55.64,
-      49.64
+      48.26
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 173.3,
+    "DayChangePct": -1.37,
+    "Pos52w": 33.5,
     "VolRatio": 2.71,
     "EPS_Growth": 23.5,
     "Revenue_YoY": 6.7,
@@ -3246,19 +3246,19 @@
     "BT_3M_Avg": 5.81,
     "BT_3M_Win": 75.0,
     "BT_Events": 12,
-    "PER": 24.512022,
-    "PER(예상)": 15.395317,
+    "PER": 24.863703,
+    "PER(예상)": 15.399886,
     "PBR": 5.1962457,
     "ROE": 0.22568001,
-    "EPS": 7.07,
-    "EPS(예상)": 11.25667,
+    "EPS": 6.97,
+    "EPS(예상)": 11.25333,
     "EarningsDate": "2027년 2월 9일"
   },
   {
     "Ticker": "NVS",
     "Name": "Novartis AG",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 41.6,
+    "RSI": 39.94,
     "RSI_Series": [
       64.51,
       65.89,
@@ -3289,9 +3289,9 @@
       39.86,
       38.02,
       41.6,
-      41.6
+      39.94
     ],
-    "WeeklyRSI": 48.24,
+    "WeeklyRSI": 47.58,
     "WeeklyRSI_Series": [
       54.62,
       53.37,
@@ -3322,15 +3322,15 @@
       51.93,
       53.62,
       49.82,
-      48.24
+      47.58
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 148.82,
+    "DayChangePct": -0.59,
+    "Pos52w": 38.0,
     "VolRatio": 0.95,
     "EPS_Growth": -68.8,
     "Revenue_YoY": 4.7,
@@ -3339,11 +3339,11 @@
     "BT_3M_Avg": 9.94,
     "BT_3M_Win": 80.0,
     "BT_Events": 15,
-    "PER": 28.400766,
+    "PER": 28.5643,
     "PER(예상)": 14.962875,
     "PBR": 7.5497165,
     "ROE": 0.24328,
-    "EPS": 5.24,
+    "EPS": 5.21,
     "EPS(예상)": 9.94595,
     "EarningsDate": "2027년 2월 3일"
   },
@@ -3351,7 +3351,7 @@
     "Ticker": "BABA",
     "Name": "Alibaba Group Holding Limited",
     "Sector": "Internet Retail",
-    "RSI": 37.33,
+    "RSI": 37.51,
     "RSI_Series": [
       57.69,
       49.37,
@@ -3382,9 +3382,9 @@
       35.42,
       35.47,
       37.33,
-      37.33
+      37.51
     ],
-    "WeeklyRSI": 36.61,
+    "WeeklyRSI": 36.64,
     "WeeklyRSI_Series": [
       40.94,
       39.42,
@@ -3415,16 +3415,16 @@
       38.68,
       36.92,
       38.22,
-      36.61
+      36.64
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.94,
+    "Price": 83.64,
+    "DayChangePct": 0.07,
+    "Pos52w": 2.7,
+    "VolRatio": 0.97,
     "EPS_Growth": 196.5,
     "Revenue_YoY": 9.6,
     "BT_1M_Avg": 1.57,
@@ -3444,7 +3444,7 @@
     "Ticker": "HSBC",
     "Name": "HSBC Holdings plc",
     "Sector": "Banks - Diversified",
-    "RSI": 30.01,
+    "RSI": 31.18,
     "RSI_Series": [
       38.22,
       47.36,
@@ -3475,9 +3475,9 @@
       25.28,
       23.63,
       30.01,
-      30.01
+      31.18
     ],
-    "WeeklyRSI": 32.14,
+    "WeeklyRSI": 32.35,
     "WeeklyRSI_Series": [
       63.33,
       58.62,
@@ -3508,16 +3508,16 @@
       38.8,
       38.43,
       34.36,
-      32.14
+      32.35
     ],
     "DualOversold": "🎯",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "⚠️",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.1,
+    "Price": 75.99,
+    "DayChangePct": 0.36,
+    "Pos52w": 7.7,
+    "VolRatio": 1.14,
     "EPS_Growth": 46.4,
     "Revenue_YoY": 6.0,
     "BT_1M_Avg": 4.54,
@@ -3525,11 +3525,11 @@
     "BT_3M_Avg": 11.6,
     "BT_3M_Win": 100.0,
     "BT_Events": 13,
-    "PER": 9.933333,
+    "PER": 9.894531,
     "PER(예상)": 8.119405,
     "PBR": 5.996449,
     "ROE": 0.14219,
-    "EPS": 7.65,
+    "EPS": 7.68,
     "EPS(예상)": 9.35906,
     "EarningsDate": "2027년 2월 23일"
   },
@@ -3537,7 +3537,7 @@
     "Ticker": "TM",
     "Name": "Toyota Motor Corporation",
     "Sector": "Auto Manufacturers",
-    "RSI": 40.7,
+    "RSI": 46.99,
     "RSI_Series": [
       73.54,
       74.94,
@@ -3568,9 +3568,9 @@
       49.34,
       40.97,
       40.7,
-      40.7
+      46.99
     ],
-    "WeeklyRSI": 51.75,
+    "WeeklyRSI": 54.5,
     "WeeklyRSI_Series": [
       39.92,
       34.15,
@@ -3601,15 +3601,15 @@
       62.39,
       63.53,
       56.98,
-      51.75
+      54.5
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 206.25,
+    "DayChangePct": 1.92,
+    "Pos52w": 48.5,
     "VolRatio": 0.99,
     "EPS_Growth": -10.1,
     "Revenue_YoY": 8.6,
@@ -3618,11 +3618,11 @@
     "BT_3M_Avg": -2.18,
     "BT_3M_Win": 47.1,
     "BT_Events": 17,
-    "PER": 9.404924,
+    "PER": 9.228188,
     "PER(예상)": 13.070342,
     "PBR": 16.415499,
     "ROE": 0.115839995,
-    "EPS": 21.93,
+    "EPS": 22.35,
     "EPS(예상)": 15.78,
     "EarningsDate": "2026년 11월 5일"
   },
@@ -3630,7 +3630,7 @@
     "Ticker": "CSCO",
     "Name": "Cisco Systems, Inc.",
     "Sector": "Communication Equipment",
-    "RSI": 72.12,
+    "RSI": 76.06,
     "RSI_Series": [
       28.34,
       38.5,
@@ -3661,9 +3661,9 @@
       66.13,
       67.78,
       72.12,
-      72.12
+      76.06
     ],
-    "WeeklyRSI": 63.44,
+    "WeeklyRSI": 66.05,
     "WeeklyRSI_Series": [
       86.56,
       86.92,
@@ -3694,16 +3694,16 @@
       44.07,
       54.12,
       59.28,
-      63.44
+      66.05
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.96,
+    "Price": 130.97,
+    "DayChangePct": 4.59,
+    "Pos52w": 97.7,
+    "VolRatio": 3.08,
     "EPS_Growth": 58.3,
     "Revenue_YoY": 24.4,
     "BT_1M_Avg": 5.46,
@@ -3723,7 +3723,7 @@
     "Ticker": "MRK",
     "Name": "Merck & Co., Inc.",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 43.98,
+    "RSI": 40.9,
     "RSI_Series": [
       51.34,
       54.14,
@@ -3754,9 +3754,9 @@
       37.75,
       35.22,
       43.98,
-      43.98
+      40.9
     ],
-    "WeeklyRSI": 50.18,
+    "WeeklyRSI": 48.63,
     "WeeklyRSI_Series": [
       58.75,
       60.7,
@@ -3787,16 +3787,16 @@
       53.72,
       56.19,
       51.29,
-      50.18
+      48.63
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.62,
+    "Price": 136.02,
+    "DayChangePct": -1.36,
+    "Pos52w": 63.0,
+    "VolRatio": 1.68,
     "EPS_Growth": -12.0,
     "Revenue_YoY": 4.7,
     "BT_1M_Avg": 1.21,
@@ -3816,7 +3816,7 @@
     "Ticker": "AMAT",
     "Name": "Applied Materials, Inc.",
     "Sector": "Semiconductor Equipment & Materials",
-    "RSI": 48.29,
+    "RSI": 48.72,
     "RSI_Series": [
       30.46,
       41.43,
@@ -3847,9 +3847,9 @@
       38.08,
       42.48,
       48.29,
-      48.29
+      48.72
     ],
-    "WeeklyRSI": 39.83,
+    "WeeklyRSI": 40.08,
     "WeeklyRSI_Series": [
       72.34,
       72.7,
@@ -3880,16 +3880,16 @@
       38.36,
       38.32,
       37.24,
-      39.83
+      40.08
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.95,
+    "Price": 328.26,
+    "DayChangePct": 0.52,
+    "Pos52w": 14.9,
+    "VolRatio": 1.96,
     "EPS_Growth": 43.3,
     "Revenue_YoY": 53.1,
     "BT_1M_Avg": 3.39,
@@ -3897,11 +3897,11 @@
     "BT_3M_Avg": 32.64,
     "BT_3M_Win": 83.3,
     "BT_Events": 10,
-    "PER": 26.011095,
+    "PER": 25.867615,
     "PER(예상)": 13.238773,
     "PBR": 9.933426,
     "ROE": 0.4337,
-    "EPS": 12.62,
+    "EPS": 12.69,
     "EPS(예상)": 24.79535,
     "EarningsDate": "2026년 11월 12일"
   },
@@ -3909,7 +3909,7 @@
     "Ticker": "LRCX",
     "Name": "Lam Research Corporation",
     "Sector": "Semiconductor Equipment & Materials",
-    "RSI": 49.34,
+    "RSI": 48.36,
     "RSI_Series": [
       30.37,
       39.34,
@@ -3940,9 +3940,9 @@
       36.06,
       42.95,
       49.34,
-      49.34
+      48.36
     ],
-    "WeeklyRSI": 40.43,
+    "WeeklyRSI": 39.92,
     "WeeklyRSI_Series": [
       74.05,
       68.32,
@@ -3973,15 +3973,15 @@
       37.69,
       38.48,
       36.6,
-      40.43
+      39.92
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 197.18,
+    "DayChangePct": -1.24,
+    "Pos52w": 9.9,
     "VolRatio": 1.93,
     "EPS_Growth": 76.6,
     "Revenue_YoY": 54.4,
@@ -4002,7 +4002,7 @@
     "Ticker": "PM",
     "Name": "Philip Morris International Inc.",
     "Sector": "Tobacco",
-    "RSI": 38.47,
+    "RSI": 41.93,
     "RSI_Series": [
       45.9,
       40.76,
@@ -4033,9 +4033,9 @@
       38.77,
       35.25,
       38.47,
-      38.47
+      41.93
     ],
-    "WeeklyRSI": 43.8,
+    "WeeklyRSI": 45.14,
     "WeeklyRSI_Series": [
       54.72,
       55.26,
@@ -4066,15 +4066,15 @@
       49.02,
       50.85,
       44.11,
-      43.8
+      45.14
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 180.94,
+    "DayChangePct": 1.13,
+    "Pos52w": 46.7,
     "VolRatio": 1.29,
     "EPS_Growth": -4.8,
     "Revenue_YoY": 5.5,
@@ -4083,11 +4083,11 @@
     "BT_3M_Avg": 7.09,
     "BT_3M_Win": 66.7,
     "BT_Events": 9,
-    "PER": 26.414598,
+    "PER": 26.109669,
     "PER(예상)": 20.094465,
     "PBR": -35.534172,
     "ROE": null,
-    "EPS": 6.85,
+    "EPS": 6.93,
     "EPS(예상)": 9.00447,
     "EarningsDate": "2026년 10월 21일"
   },
@@ -4095,7 +4095,7 @@
     "Ticker": "RTX",
     "Name": "RTX Corporation",
     "Sector": "Aerospace & Defense",
-    "RSI": 44.1,
+    "RSI": 52.84,
     "RSI_Series": [
       43.59,
       52.43,
@@ -4126,9 +4126,9 @@
       48.77,
       44.13,
       44.1,
-      44.1
+      52.84
     ],
-    "WeeklyRSI": 50.13,
+    "WeeklyRSI": 53.24,
     "WeeklyRSI_Series": [
       47.06,
       48.06,
@@ -4159,16 +4159,16 @@
       52.23,
       56.36,
       56.21,
-      50.13
+      53.24
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.06,
+    "Price": 201.7,
+    "DayChangePct": 2.6,
+    "Pos52w": 55.1,
+    "VolRatio": 2.15,
     "EPS_Growth": 34.0,
     "Revenue_YoY": 11.1,
     "BT_1M_Avg": 1.96,
@@ -4188,7 +4188,7 @@
     "Ticker": "UNH",
     "Name": "UnitedHealth Group Incorporated",
     "Sector": "Healthcare Plans",
-    "RSI": 43.18,
+    "RSI": 42.13,
     "RSI_Series": [
       46.24,
       48.77,
@@ -4219,9 +4219,9 @@
       34.04,
       35.0,
       43.18,
-      43.18
+      42.13
     ],
-    "WeeklyRSI": 42.66,
+    "WeeklyRSI": 42.11,
     "WeeklyRSI_Series": [
       62.4,
       65.96,
@@ -4252,36 +4252,36 @@
       41.74,
       44.9,
       40.4,
-      42.66
+      42.11
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 347.28,
+    "DayChangePct": -0.54,
+    "Pos52w": 44.4,
     "VolRatio": 1.11,
     "EPS_Growth": 76.1,
     "Revenue_YoY": -0.4,
-    "BT_1M_Avg": NaN,
+    "BT_1M_Avg": 4.14,
     "BT_1M_Win": 71.4,
     "BT_3M_Avg": 4.38,
     "BT_3M_Win": 75.0,
     "BT_Events": 21,
-    "PER": 19.821917,
-    "PER(예상)": 14.685945,
+    "PER": 19.924269,
+    "PER(예상)": 14.686622,
     "PBR": 3.1720283,
     "ROE": 0.15773,
-    "EPS": 17.52,
-    "EPS(예상)": 23.6471,
+    "EPS": 17.43,
+    "EPS(예상)": 23.64601,
     "EarningsDate": "2026년 10월 13일"
   },
   {
     "Ticker": "GS",
     "Name": "The Goldman Sachs Group, Inc.",
     "Sector": "Capital Markets",
-    "RSI": 46.37,
+    "RSI": 48.57,
     "RSI_Series": [
       40.27,
       50.23,
@@ -4312,9 +4312,9 @@
       34.1,
       40.28,
       46.37,
-      46.37
+      48.57
     ],
-    "WeeklyRSI": 37.65,
+    "WeeklyRSI": 38.98,
     "WeeklyRSI_Series": [
       71.44,
       72.57,
@@ -4345,15 +4345,15 @@
       35.3,
       36.39,
       33.88,
-      37.65
+      38.98
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 822.92,
+    "DayChangePct": 1.03,
+    "Pos52w": 13.8,
     "VolRatio": 1.57,
     "EPS_Growth": 38.8,
     "Revenue_YoY": 23.3,
@@ -4374,7 +4374,7 @@
     "Ticker": "MS",
     "Name": "Morgan Stanley",
     "Sector": "Capital Markets",
-    "RSI": 45.35,
+    "RSI": 45.92,
     "RSI_Series": [
       42.33,
       48.96,
@@ -4405,9 +4405,9 @@
       29.53,
       35.34,
       45.35,
-      45.35
+      45.92
     ],
-    "WeeklyRSI": 37.88,
+    "WeeklyRSI": 38.18,
     "WeeklyRSI_Series": [
       72.08,
       73.61,
@@ -4438,16 +4438,16 @@
       37.23,
       36.79,
       33.43,
-      37.88
+      38.18
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.82,
+    "Price": 168.21,
+    "DayChangePct": 0.24,
+    "Pos52w": 19.4,
+    "VolRatio": 1.84,
     "EPS_Growth": 8.2,
     "Revenue_YoY": 10.8,
     "BT_1M_Avg": 2.55,
@@ -4467,7 +4467,7 @@
     "Ticker": "WFC",
     "Name": "Wells Fargo & Company",
     "Sector": "Banks - Diversified",
-    "RSI": 41.43,
+    "RSI": 46.81,
     "RSI_Series": [
       50.32,
       55.02,
@@ -4498,9 +4498,9 @@
       23.32,
       28.97,
       41.43,
-      41.43
+      46.81
     ],
-    "WeeklyRSI": 41.53,
+    "WeeklyRSI": 43.8,
     "WeeklyRSI_Series": [
       44.97,
       50.61,
@@ -4531,16 +4531,16 @@
       47.65,
       45.33,
       39.26,
-      41.53
+      43.8
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.08,
+    "Price": 78.4,
+    "DayChangePct": 1.88,
+    "Pos52w": 23.3,
+    "VolRatio": 2.12,
     "EPS_Growth": 12.7,
     "Revenue_YoY": 0.4,
     "BT_1M_Avg": 5.9,
@@ -4560,7 +4560,7 @@
     "Ticker": "MCD",
     "Name": "McDonald's Corporation",
     "Sector": "Restaurants",
-    "RSI": 53.23,
+    "RSI": 56.81,
     "RSI_Series": [
       73.48,
       76.04,
@@ -4591,9 +4591,9 @@
       57.71,
       52.38,
       53.23,
-      53.23
+      56.81
     ],
-    "WeeklyRSI": 55.94,
+    "WeeklyRSI": 58.07,
     "WeeklyRSI_Series": [
       34.74,
       35.29,
@@ -4624,16 +4624,16 @@
       58.64,
       59.61,
       58.98,
-      55.94
+      58.07
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.85,
+    "Price": 282.6,
+    "DayChangePct": 1.04,
+    "Pos52w": 47.4,
+    "VolRatio": 1.89,
     "EPS_Growth": 10.4,
     "Revenue_YoY": 1.1,
     "BT_1M_Avg": 0.64,
@@ -4641,11 +4641,11 @@
     "BT_3M_Avg": 1.84,
     "BT_3M_Win": 50.0,
     "BT_Events": 19,
-    "PER": 22.357595,
+    "PER": 22.129992,
     "PER(예상)": 20.737722,
     "PBR": -581.4815,
     "ROE": null,
-    "EPS": 12.64,
+    "EPS": 12.77,
     "EPS(예상)": 13.62734,
     "EarningsDate": "2026년 11월 4일"
   },
@@ -4653,7 +4653,7 @@
     "Ticker": "TMUS",
     "Name": "T-Mobile US, Inc.",
     "Sector": "Telecom Services",
-    "RSI": 39.14,
+    "RSI": 52.91,
     "RSI_Series": [
       54.1,
       60.04,
@@ -4684,9 +4684,9 @@
       36.13,
       34.05,
       39.14,
-      39.14
+      52.91
     ],
-    "WeeklyRSI": 40.79,
+    "WeeklyRSI": 45.94,
     "WeeklyRSI_Series": [
       39.48,
       35.03,
@@ -4717,16 +4717,16 @@
       47.86,
       46.75,
       41.65,
-      40.79
+      45.94
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.89,
+    "Price": 164.96,
+    "DayChangePct": 5.42,
+    "Pos52w": 26.2,
+    "VolRatio": 2.97,
     "EPS_Growth": 33.6,
     "Revenue_YoY": 7.4,
     "BT_1M_Avg": 4.49,
@@ -4746,7 +4746,7 @@
     "Ticker": "SAP",
     "Name": "SAP SE",
     "Sector": "Software - Application",
-    "RSI": 35.65,
+    "RSI": 41.18,
     "RSI_Series": [
       55.59,
       59.18,
@@ -4777,9 +4777,9 @@
       32.73,
       31.12,
       35.65,
-      35.65
+      41.18
     ],
-    "WeeklyRSI": 45.04,
+    "WeeklyRSI": 46.76,
     "WeeklyRSI_Series": [
       40.31,
       42.16,
@@ -4810,16 +4810,16 @@
       52.17,
       48.33,
       45.2,
-      45.04
+      46.76
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.02,
+    "Price": 199.82,
+    "DayChangePct": 1.93,
+    "Pos52w": 49.4,
+    "VolRatio": 1.07,
     "EPS_Growth": 13.4,
     "Revenue_YoY": 13.2,
     "BT_1M_Avg": 4.28,
@@ -4839,7 +4839,7 @@
     "Ticker": "GEV",
     "Name": "GE Vernova Inc.",
     "Sector": "Specialty Industrial Machinery",
-    "RSI": 54.74,
+    "RSI": 56.21,
     "RSI_Series": [
       35.18,
       43.26,
@@ -4870,9 +4870,9 @@
       40.68,
       49.97,
       54.74,
-      54.74
+      56.21
     ],
-    "WeeklyRSI": 46.07,
+    "WeeklyRSI": 46.88,
     "WeeklyRSI_Series": [
       59.86,
       56.25,
@@ -4903,16 +4903,16 @@
       38.08,
       42.46,
       36.82,
-      46.07
+      46.88
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.07,
+    "Price": 817.66,
+    "DayChangePct": 1.55,
+    "Pos52w": 34.6,
+    "VolRatio": 1.08,
     "EPS_Growth": 193.3,
     "Revenue_YoY": 26.8,
     "BT_1M_Avg": 6.43,
@@ -4932,7 +4932,7 @@
     "Ticker": "LIN",
     "Name": "Linde plc",
     "Sector": "Specialty Chemicals",
-    "RSI": 36.35,
+    "RSI": 38.16,
     "RSI_Series": [
       60.19,
       63.15,
@@ -4963,9 +4963,9 @@
       32.16,
       32.19,
       36.35,
-      36.35
+      38.16
     ],
-    "WeeklyRSI": 47.45,
+    "WeeklyRSI": 47.98,
     "WeeklyRSI_Series": [
       55.32,
       58.3,
@@ -4996,15 +4996,15 @@
       60.78,
       59.39,
       51.07,
-      47.45
+      47.98
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 494.15,
+    "DayChangePct": 0.39,
+    "Pos52w": 57.7,
     "VolRatio": 2.68,
     "EPS_Growth": -10.5,
     "Revenue_YoY": 9.2,
@@ -5013,19 +5013,19 @@
     "BT_3M_Avg": 9.3,
     "BT_3M_Win": 87.5,
     "BT_Events": 16,
-    "PER": 32.812084,
-    "PER(예상)": 25.264324,
+    "PER": 32.681877,
+    "PER(예상)": 25.267101,
     "PBR": 5.754562,
     "ROE": 0.17723,
-    "EPS": 15.06,
-    "EPS(예상)": 19.5592,
+    "EPS": 15.12,
+    "EPS(예상)": 19.55705,
     "EarningsDate": "2026년 10월 29일"
   },
   {
     "Ticker": "SHEL",
     "Name": "Shell plc",
     "Sector": "Oil & Gas Integrated",
-    "RSI": 39.91,
+    "RSI": 43.85,
     "RSI_Series": [
       41.19,
       40.73,
@@ -5056,9 +5056,9 @@
       29.97,
       29.14,
       39.91,
-      39.91
+      43.85
     ],
-    "WeeklyRSI": 47.77,
+    "WeeklyRSI": 49.39,
     "WeeklyRSI_Series": [
       52.92,
       55.31,
@@ -5089,16 +5089,16 @@
       52.03,
       54.93,
       48.01,
-      47.77
+      49.39
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.18,
+    "Price": 93.62,
+    "DayChangePct": 1.38,
+    "Pos52w": 61.3,
+    "VolRatio": 1.17,
     "EPS_Growth": 136.7,
     "Revenue_YoY": 36.2,
     "BT_1M_Avg": 8.51,
@@ -5118,7 +5118,7 @@
     "Ticker": "RY",
     "Name": "Royal Bank of Canada",
     "Sector": "Banks - Diversified",
-    "RSI": 33.25,
+    "RSI": 33.53,
     "RSI_Series": [
       49.04,
       53.82,
@@ -5149,9 +5149,9 @@
       30.14,
       29.91,
       33.25,
-      33.25
+      33.53
     ],
-    "WeeklyRSI": 37.44,
+    "WeeklyRSI": 37.51,
     "WeeklyRSI_Series": [
       74.58,
       77.09,
@@ -5182,16 +5182,16 @@
       44.6,
       44.76,
       39.67,
-      37.44
+      37.51
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "⚠️",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.65,
+    "Price": 178.78,
+    "DayChangePct": 0.06,
+    "Pos52w": 35.5,
+    "VolRatio": 0.74,
     "EPS_Growth": 8.5,
     "Revenue_YoY": 7.0,
     "BT_1M_Avg": 3.63,
@@ -5211,7 +5211,7 @@
     "Ticker": "PEP",
     "Name": "PepsiCo, Inc.",
     "Sector": "Beverages - Non-Alcoholic",
-    "RSI": 45.14,
+    "RSI": 52.33,
     "RSI_Series": [
       62.38,
       63.18,
@@ -5242,9 +5242,9 @@
       46.84,
       44.14,
       45.14,
-      45.14
+      52.33
     ],
-    "WeeklyRSI": 47.0,
+    "WeeklyRSI": 50.02,
     "WeeklyRSI_Series": [
       41.64,
       39.83,
@@ -5275,15 +5275,15 @@
       55.61,
       48.22,
       44.1,
-      47.0
+      50.02
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 139.37,
+    "DayChangePct": 2.13,
+    "Pos52w": 33.1,
     "VolRatio": 3.13,
     "EPS_Growth": 17.4,
     "Revenue_YoY": 5.6,
@@ -5292,11 +5292,11 @@
     "BT_3M_Avg": 1.07,
     "BT_3M_Win": 50.0,
     "BT_Events": 15,
-    "PER": 17.530817,
+    "PER": 17.163794,
     "PER(예상)": 16.291647,
     "PBR": 8.527809,
     "ROE": 0.52187,
-    "EPS": 7.95,
+    "EPS": 8.12,
     "EPS(예상)": 8.55469,
     "EarningsDate": "2027년 2월 10일"
   },
@@ -5304,7 +5304,7 @@
     "Ticker": "INTC",
     "Name": "Intel Corporation",
     "Sector": "Semiconductors",
-    "RSI": 48.39,
+    "RSI": 48.68,
     "RSI_Series": [
       25.72,
       29.48,
@@ -5335,9 +5335,9 @@
       37.42,
       41.23,
       48.39,
-      48.39
+      48.68
     ],
-    "WeeklyRSI": 39.71,
+    "WeeklyRSI": 39.83,
     "WeeklyRSI_Series": [
       74.65,
       64.19,
@@ -5368,16 +5368,16 @@
       38.12,
       38.73,
       37.35,
-      39.71
+      39.83
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.39,
+    "Price": 58.8,
+    "DayChangePct": 0.36,
+    "Pos52w": 22.2,
+    "VolRatio": 1.4,
     "EPS_Growth": -32.7,
     "Revenue_YoY": 20.9,
     "BT_1M_Avg": -1.84,
@@ -5397,7 +5397,7 @@
     "Ticker": "IBM",
     "Name": "International Business Machines Corporation",
     "Sector": "Information Technology Services",
-    "RSI": 58.85,
+    "RSI": 62.18,
     "RSI_Series": [
       51.46,
       52.64,
@@ -5428,9 +5428,9 @@
       55.68,
       56.98,
       58.85,
-      58.85
+      62.18
     ],
-    "WeeklyRSI": 57.11,
+    "WeeklyRSI": 59.05,
     "WeeklyRSI_Series": [
       59.92,
       56.11,
@@ -5461,16 +5461,16 @@
       51.46,
       57.56,
       58.72,
-      57.11
+      59.05
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.68,
+    "Price": 276.58,
+    "DayChangePct": 2.13,
+    "Pos52w": 58.1,
+    "VolRatio": 2.69,
     "EPS_Growth": 25.0,
     "Revenue_YoY": 4.7,
     "BT_1M_Avg": 6.81,
@@ -5490,7 +5490,7 @@
     "Ticker": "MUFG",
     "Name": "Mitsubishi UFJ Financial Group, Inc.",
     "Sector": "Banks - Diversified",
-    "RSI": 36.84,
+    "RSI": 36.98,
     "RSI_Series": [
       39.18,
       48.61,
@@ -5521,9 +5521,9 @@
       27.54,
       29.12,
       36.84,
-      36.84
+      36.98
     ],
-    "WeeklyRSI": 40.74,
+    "WeeklyRSI": 40.78,
     "WeeklyRSI_Series": [
       57.72,
       63.2,
@@ -5554,15 +5554,15 @@
       45.38,
       47.39,
       41.88,
-      40.74
+      40.78
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 18.71,
+    "DayChangePct": 0.05,
+    "Pos52w": 34.8,
     "VolRatio": 0.62,
     "EPS_Growth": 11.4,
     "Revenue_YoY": 21.0,
@@ -5583,7 +5583,7 @@
     "Ticker": "AXP",
     "Name": "American Express Company",
     "Sector": "Credit Services",
-    "RSI": 40.81,
+    "RSI": 45.08,
     "RSI_Series": [
       51.91,
       54.62,
@@ -5614,9 +5614,9 @@
       29.9,
       29.6,
       40.81,
-      40.81
+      45.08
     ],
-    "WeeklyRSI": 39.47,
+    "WeeklyRSI": 41.47,
     "WeeklyRSI_Series": [
       46.31,
       44.01,
@@ -5647,16 +5647,16 @@
       47.42,
       44.04,
       40.45,
-      39.47
+      41.47
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.95,
+    "Price": 302.22,
+    "DayChangePct": 1.38,
+    "Pos52w": 16.2,
+    "VolRatio": 2.0,
     "EPS_Growth": 30.9,
     "Revenue_YoY": 11.3,
     "BT_1M_Avg": 4.27,
@@ -5676,7 +5676,7 @@
     "Ticker": "VZ",
     "Name": "Verizon Communications Inc.",
     "Sector": "Telecom Services",
-    "RSI": 59.01,
+    "RSI": 67.83,
     "RSI_Series": [
       52.79,
       54.72,
@@ -5707,9 +5707,9 @@
       54.27,
       54.49,
       59.01,
-      59.01
+      67.83
     ],
-    "WeeklyRSI": 56.09,
+    "WeeklyRSI": 60.33,
     "WeeklyRSI_Series": [
       55.47,
       47.38,
@@ -5740,15 +5740,15 @@
       53.8,
       56.33,
       54.49,
-      56.09
+      60.33
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 50.11,
+    "DayChangePct": 3.38,
+    "Pos52w": 87.9,
     "VolRatio": 3.46,
     "EPS_Growth": 6.8,
     "Revenue_YoY": 1.5,
@@ -5769,7 +5769,7 @@
     "Ticker": "BHP",
     "Name": "BHP Group Limited",
     "Sector": "Other Industrial Metals & Mining",
-    "RSI": 47.07,
+    "RSI": 48.1,
     "RSI_Series": [
       43.94,
       52.17,
@@ -5800,9 +5800,9 @@
       37.87,
       37.91,
       47.07,
-      47.07
+      48.1
     ],
-    "WeeklyRSI": 42.88,
+    "WeeklyRSI": 43.25,
     "WeeklyRSI_Series": [
       73.54,
       62.19,
@@ -5833,20 +5833,20 @@
       42.31,
       45.24,
       43.14,
-      42.88
+      43.25
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 74.02,
+    "DayChangePct": 0.49,
+    "Pos52w": 35.8,
     "VolRatio": 1.13,
     "EPS_Growth": -9.0,
     "Revenue_YoY": 18.3,
-    "BT_1M_Avg": NaN,
-    "BT_1M_Win": 37.5,
+    "BT_1M_Avg": 2.44,
+    "BT_1M_Win": 50.0,
     "BT_3M_Avg": -1.01,
     "BT_3M_Win": 33.3,
     "BT_Events": 8,
@@ -5862,7 +5862,7 @@
     "Ticker": "AMGN",
     "Name": "Amgen Inc.",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 53.55,
+    "RSI": 55.68,
     "RSI_Series": [
       60.47,
       62.5,
@@ -5893,9 +5893,9 @@
       48.67,
       50.46,
       53.55,
-      53.55
+      55.68
     ],
-    "WeeklyRSI": 62.21,
+    "WeeklyRSI": 62.9,
     "WeeklyRSI_Series": [
       49.03,
       54.26,
@@ -5926,15 +5926,15 @@
       64.42,
       66.19,
       62.33,
-      62.21
+      62.9
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 475.54,
+    "DayChangePct": 0.76,
+    "Pos52w": 92.4,
     "VolRatio": 3.04,
     "EPS_Growth": 19.4,
     "Revenue_YoY": 8.5,
@@ -5943,11 +5943,11 @@
     "BT_3M_Avg": 6.45,
     "BT_3M_Win": 61.1,
     "BT_Events": 18,
-    "PER": 27.567537,
+    "PER": 27.361336,
     "PER(예상)": 18.884132,
     "PBR": 17.921911,
     "ROE": 0.78353,
-    "EPS": 17.25,
+    "EPS": 17.38,
     "EPS(예상)": 25.18199,
     "EarningsDate": "2026년 11월 3일"
   },
@@ -5955,7 +5955,7 @@
     "Ticker": "ABT",
     "Name": "Abbott Laboratories",
     "Sector": "Medical Devices",
-    "RSI": 46.29,
+    "RSI": 49.6,
     "RSI_Series": [
       58.48,
       59.43,
@@ -5986,9 +5986,9 @@
       45.4,
       48.94,
       46.29,
-      46.29
+      49.6
     ],
-    "WeeklyRSI": 49.29,
+    "WeeklyRSI": 50.78,
     "WeeklyRSI_Series": [
       23.2,
       33.51,
@@ -6019,16 +6019,16 @@
       54.36,
       49.45,
       49.79,
-      49.29
+      50.78
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.5,
+    "Price": 104.93,
+    "DayChangePct": 1.2,
+    "Pos52w": 48.3,
+    "VolRatio": 2.51,
     "EPS_Growth": -43.6,
     "Revenue_YoY": 14.5,
     "BT_1M_Avg": 0.08,
@@ -6036,11 +6036,11 @@
     "BT_3M_Avg": 2.26,
     "BT_3M_Win": 65.0,
     "BT_Events": 21,
-    "PER": 39.152985,
+    "PER": 38.719555,
     "PER(예상)": 17.690567,
     "PBR": 3.561537,
     "ROE": 0.09137999,
-    "EPS": 2.68,
+    "EPS": 2.71,
     "EPS(예상)": 5.93141,
     "EarningsDate": "2026년 10월 21일"
   },
@@ -6048,7 +6048,7 @@
     "Ticker": "KLAC",
     "Name": "KLA Corporation",
     "Sector": "Semiconductor Equipment & Materials",
-    "RSI": 53.59,
+    "RSI": 54.42,
     "RSI_Series": [
       35.08,
       43.84,
@@ -6079,9 +6079,9 @@
       42.01,
       47.55,
       53.59,
-      53.59
+      54.42
     ],
-    "WeeklyRSI": 45.44,
+    "WeeklyRSI": 45.9,
     "WeeklyRSI_Series": [
       66.97,
       67.19,
@@ -6112,15 +6112,15 @@
       41.87,
       43.32,
       42.48,
-      45.44
+      45.9
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 152.82,
+    "DayChangePct": 1.0,
+    "Pos52w": 16.9,
     "VolRatio": 1.88,
     "EPS_Growth": 38.8,
     "Revenue_YoY": 28.9,
@@ -6141,7 +6141,7 @@
     "Ticker": "T",
     "Name": "AT&T Inc.",
     "Sector": "Telecom Services",
-    "RSI": 53.3,
+    "RSI": 64.4,
     "RSI_Series": [
       41.2,
       43.25,
@@ -6172,9 +6172,9 @@
       44.96,
       47.47,
       53.3,
-      53.3
+      64.4
     ],
-    "WeeklyRSI": 46.4,
+    "WeeklyRSI": 50.49,
     "WeeklyRSI_Series": [
       42.17,
       34.6,
@@ -6205,15 +6205,15 @@
       48.07,
       46.77,
       45.19,
-      46.4
+      50.49
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 23.62,
+    "DayChangePct": 3.78,
+    "Pos52w": 39.1,
     "VolRatio": 2.0,
     "EPS_Growth": -90.4,
     "Revenue_YoY": 5.3,
@@ -6222,11 +6222,11 @@
     "BT_3M_Avg": 0.83,
     "BT_3M_Win": 47.8,
     "BT_Events": 24,
-    "PER": 12.631017,
+    "PER": 12.175258,
     "PER(예상)": 9.104716,
     "PBR": 1.495694,
     "ROE": 0.11613,
-    "EPS": 1.87,
+    "EPS": 1.94,
     "EPS(예상)": 2.59426,
     "EarningsDate": "2027년 1월 27일"
   },
@@ -6234,7 +6234,7 @@
     "Ticker": "NEE",
     "Name": "NextEra Energy, Inc.",
     "Sector": "Utilities - Regulated Electric",
-    "RSI": 41.45,
+    "RSI": 45.58,
     "RSI_Series": [
       66.79,
       66.37,
@@ -6265,9 +6265,9 @@
       30.29,
       35.23,
       41.45,
-      41.45
+      45.58
     ],
-    "WeeklyRSI": 45.62,
+    "WeeklyRSI": 47.16,
     "WeeklyRSI_Series": [
       47.07,
       45.23,
@@ -6298,22 +6298,22 @@
       51.7,
       56.21,
       43.27,
-      45.62
+      47.16
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 82.24,
+    "DayChangePct": 1.12,
+    "Pos52w": 32.2,
     "VolRatio": 1.59,
     "EPS_Growth": 93.2,
     "Revenue_YoY": 1.6,
     "BT_1M_Avg": 0.03,
     "BT_1M_Win": 47.1,
-    "BT_3M_Avg": NaN,
-    "BT_3M_Win": 52.9,
+    "BT_3M_Avg": 3.2,
+    "BT_3M_Win": 58.8,
     "BT_Events": 17,
     "PER": 14.89855,
     "PER(예상)": 18.81526,
@@ -6327,7 +6327,7 @@
     "Ticker": "TMO",
     "Name": "Thermo Fisher Scientific Inc.",
     "Sector": "Diagnostics & Research",
-    "RSI": 57.19,
+    "RSI": 57.28,
     "RSI_Series": [
       54.75,
       61.55,
@@ -6358,9 +6358,9 @@
       40.47,
       53.39,
       57.19,
-      57.19
+      57.28
     ],
-    "WeeklyRSI": 64.31,
+    "WeeklyRSI": 64.35,
     "WeeklyRSI_Series": [
       48.08,
       44.58,
@@ -6391,16 +6391,16 @@
       63.83,
       67.18,
       58.39,
-      64.31
+      64.35
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.56,
+    "Price": 712.39,
+    "DayChangePct": 0.05,
+    "Pos52w": 94.8,
+    "VolRatio": 1.6,
     "EPS_Growth": 8.7,
     "Revenue_YoY": 9.1,
     "BT_1M_Avg": -0.9,
@@ -6420,7 +6420,7 @@
     "Ticker": "TXN",
     "Name": "Texas Instruments Incorporated",
     "Sector": "Semiconductors",
-    "RSI": 53.64,
+    "RSI": 56.55,
     "RSI_Series": [
       42.55,
       52.75,
@@ -6451,9 +6451,9 @@
       41.15,
       47.24,
       53.64,
-      53.64
+      56.55
     ],
-    "WeeklyRSI": 54.18,
+    "WeeklyRSI": 56.26,
     "WeeklyRSI_Series": [
       79.58,
       68.28,
@@ -6484,16 +6484,16 @@
       51.89,
       51.97,
       50.21,
-      54.18
+      56.26
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 3.54,
+    "Price": 299.9,
+    "DayChangePct": 3.1,
+    "Pos52w": 78.7,
+    "VolRatio": 3.55,
     "EPS_Growth": 77.0,
     "Revenue_YoY": 27.7,
     "BT_1M_Avg": 6.37,
@@ -6501,11 +6501,11 @@
     "BT_3M_Avg": 13.4,
     "BT_3M_Win": 70.0,
     "BT_Events": 10,
-    "PER": 38.897533,
+    "PER": 37.72327,
     "PER(예상)": 25.474016,
     "PBR": 14.287756,
     "ROE": 0.39723998,
-    "EPS": 7.71,
+    "EPS": 7.95,
     "EPS(예상)": 11.77278,
     "EarningsDate": "2026년 10월 21일"
   },
@@ -6513,7 +6513,7 @@
     "Ticker": "C",
     "Name": "Citigroup Inc.",
     "Sector": "Banks - Diversified",
-    "RSI": 37.27,
+    "RSI": 42.73,
     "RSI_Series": [
       38.18,
       45.03,
@@ -6544,9 +6544,9 @@
       25.41,
       29.15,
       37.27,
-      37.27
+      42.73
     ],
-    "WeeklyRSI": 37.22,
+    "WeeklyRSI": 39.4,
     "WeeklyRSI_Series": [
       60.53,
       65.39,
@@ -6577,15 +6577,15 @@
       41.52,
       42.5,
       36.6,
-      37.22
+      39.4
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 110.44,
+    "DayChangePct": 2.0,
+    "Pos52w": 18.3,
     "VolRatio": 1.81,
     "EPS_Growth": 53.4,
     "Revenue_YoY": 8.0,
@@ -6606,7 +6606,7 @@
     "Ticker": "DIS",
     "Name": "The Walt Disney Company",
     "Sector": "Entertainment",
-    "RSI": 51.46,
+    "RSI": 57.74,
     "RSI_Series": [
       66.36,
       70.42,
@@ -6637,9 +6637,9 @@
       61.13,
       51.14,
       51.46,
-      51.46
+      57.74
     ],
-    "WeeklyRSI": 65.33,
+    "WeeklyRSI": 69.47,
     "WeeklyRSI_Series": [
       45.72,
       43.23,
@@ -6670,16 +6670,16 @@
       71.05,
       72.82,
       73.85,
-      65.33
+      69.47
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.74,
+    "Price": 129.12,
+    "DayChangePct": 2.18,
+    "Pos52w": 87.5,
+    "VolRatio": 1.82,
     "EPS_Growth": 107.3,
     "Revenue_YoY": 15.5,
     "BT_1M_Avg": 0.85,
@@ -6687,11 +6687,11 @@
     "BT_3M_Avg": 2.93,
     "BT_3M_Win": 50.0,
     "BT_Events": 24,
-    "PER": 22.934278,
+    "PER": 22.455652,
     "PER(예상)": 15.045093,
     "PBR": 2.007369,
     "ROE": 0.09127,
-    "EPS": 5.63,
+    "EPS": 5.75,
     "EPS(예상)": 8.5822,
     "EarningsDate": "2026년 11월 17일"
   },
@@ -6699,7 +6699,7 @@
     "Ticker": "SAN",
     "Name": "Banco Santander, S.A.",
     "Sector": "Banks - Diversified",
-    "RSI": 36.39,
+    "RSI": 35.64,
     "RSI_Series": [
       36.52,
       47.58,
@@ -6730,9 +6730,9 @@
       32.22,
       31.35,
       36.39,
-      36.39
+      35.64
     ],
-    "WeeklyRSI": 37.12,
+    "WeeklyRSI": 36.85,
     "WeeklyRSI_Series": [
       58.18,
       54.99,
@@ -6763,15 +6763,15 @@
       43.04,
       40.38,
       38.07,
-      37.12
+      36.85
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 10.83,
+    "DayChangePct": -0.46,
+    "Pos52w": 8.5,
     "VolRatio": 1.02,
     "EPS_Growth": -4.3,
     "Revenue_YoY": 8.8,
@@ -6792,7 +6792,7 @@
     "Ticker": "GILD",
     "Name": "Gilead Sciences, Inc.",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 31.1,
+    "RSI": 35.36,
     "RSI_Series": [
       60.24,
       62.68,
@@ -6823,9 +6823,9 @@
       30.11,
       31.76,
       31.1,
-      31.1
+      35.36
     ],
-    "WeeklyRSI": 51.02,
+    "WeeklyRSI": 52.46,
     "WeeklyRSI_Series": [
       51.92,
       45.94,
@@ -6856,16 +6856,16 @@
       72.25,
       69.83,
       60.69,
-      51.02
+      52.46
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.67,
+    "Price": 156.56,
+    "DayChangePct": 1.29,
+    "Pos52w": 63.2,
+    "VolRatio": 2.73,
     "EPS_Growth": -20.2,
     "Revenue_YoY": 6.8,
     "BT_1M_Avg": -0.42,
@@ -6885,7 +6885,7 @@
     "Ticker": "CRM",
     "Name": "Salesforce, Inc.",
     "Sector": "Software - Application",
-    "RSI": 24.57,
+    "RSI": 23.85,
     "RSI_Series": [
       33.77,
       35.2,
@@ -6916,9 +6916,9 @@
       22.8,
       21.09,
       24.57,
-      24.57
+      23.85
     ],
-    "WeeklyRSI": 36.63,
+    "WeeklyRSI": 36.31,
     "WeeklyRSI_Series": [
       45.26,
       43.3,
@@ -6949,16 +6949,16 @@
       45.77,
       41.26,
       37.76,
-      36.63
+      36.31
     ],
     "DualOversold": "",
     "RSI_30이하": "✅",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.8,
+    "Price": 157.66,
+    "DayChangePct": -0.99,
+    "Pos52w": 9.2,
+    "VolRatio": 1.82,
     "EPS_Growth": 12.8,
     "Revenue_YoY": 13.4,
     "BT_1M_Avg": -3.22,
@@ -6978,7 +6978,7 @@
     "Ticker": "SCCO",
     "Name": "Southern Copper Corporation",
     "Sector": "Copper",
-    "RSI": 39.36,
+    "RSI": 42.38,
     "RSI_Series": [
       32.37,
       41.5,
@@ -7009,9 +7009,9 @@
       31.71,
       32.83,
       39.36,
-      39.36
+      42.38
     ],
-    "WeeklyRSI": 37.27,
+    "WeeklyRSI": 38.05,
     "WeeklyRSI_Series": [
       59.16,
       51.48,
@@ -7042,19 +7042,19 @@
       38.7,
       41.24,
       38.55,
-      37.27
+      38.05
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 142.08,
+    "DayChangePct": 1.96,
+    "Pos52w": 13.3,
     "VolRatio": 1.39,
     "EPS_Growth": 62.7,
     "Revenue_YoY": 39.1,
-    "BT_1M_Avg": NaN,
+    "BT_1M_Avg": -0.21,
     "BT_1M_Win": 37.5,
     "BT_3M_Avg": -4.85,
     "BT_3M_Win": 33.3,
@@ -7071,7 +7071,7 @@
     "Ticker": "APH",
     "Name": "Amphenol Corporation",
     "Sector": "Electronic Components",
-    "RSI": 51.29,
+    "RSI": 53.06,
     "RSI_Series": [
       42.07,
       51.21,
@@ -7102,9 +7102,9 @@
       39.49,
       45.33,
       51.29,
-      51.29
+      53.06
     ],
-    "WeeklyRSI": 50.27,
+    "WeeklyRSI": 51.28,
     "WeeklyRSI_Series": [
       57.53,
       51.9,
@@ -7135,16 +7135,16 @@
       48.21,
       51.85,
       47.73,
-      50.27
+      51.28
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.79,
+    "Price": 78.62,
+    "DayChangePct": 1.58,
+    "Pos52w": 63.4,
+    "VolRatio": 1.81,
     "EPS_Growth": 61.2,
     "Revenue_YoY": 65.1,
     "BT_1M_Avg": 1.34,
@@ -7152,11 +7152,11 @@
     "BT_3M_Avg": 9.69,
     "BT_3M_Win": 75.0,
     "BT_Events": 5,
-    "PER": 34.18261,
+    "PER": 33.598293,
     "PER(예상)": 21.42287,
     "PBR": 11.33343,
     "ROE": 0.40078,
-    "EPS": 2.3,
+    "EPS": 2.34,
     "EPS(예상)": 3.66991,
     "EarningsDate": "2027년 1월 27일"
   },
@@ -7164,7 +7164,7 @@
     "Ticker": "TJX",
     "Name": "The TJX Companies, Inc.",
     "Sector": "Apparel Retail",
-    "RSI": 51.27,
+    "RSI": 53.23,
     "RSI_Series": [
       42.56,
       47.23,
@@ -7195,9 +7195,9 @@
       47.27,
       53.01,
       51.27,
-      51.27
+      53.23
     ],
-    "WeeklyRSI": 46.89,
+    "WeeklyRSI": 47.95,
     "WeeklyRSI_Series": [
       51.49,
       57.43,
@@ -7228,15 +7228,15 @@
       50.35,
       46.25,
       43.4,
-      46.89
+      47.95
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 140.01,
+    "DayChangePct": 0.87,
+    "Pos52w": 36.5,
     "VolRatio": 1.92,
     "EPS_Growth": 8.6,
     "Revenue_YoY": 5.5,
@@ -7257,7 +7257,7 @@
     "Ticker": "ISRG",
     "Name": "Intuitive Surgical, Inc.",
     "Sector": "Medical Instruments & Supplies",
-    "RSI": 45.71,
+    "RSI": 49.5,
     "RSI_Series": [
       57.21,
       59.72,
@@ -7288,9 +7288,9 @@
       41.17,
       44.08,
       45.71,
-      45.71
+      49.5
     ],
-    "WeeklyRSI": 48.32,
+    "WeeklyRSI": 49.81,
     "WeeklyRSI_Series": [
       36.91,
       36.46,
@@ -7321,15 +7321,15 @@
       52.15,
       50.41,
       46.68,
-      48.32
+      49.81
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 417.49,
+    "DayChangePct": 1.77,
+    "Pos52w": 32.3,
     "VolRatio": 2.96,
     "EPS_Growth": -23.6,
     "Revenue_YoY": 21.7,
@@ -7350,7 +7350,7 @@
     "Ticker": "BA",
     "Name": "The Boeing Company",
     "Sector": "Aerospace & Defense",
-    "RSI": 32.74,
+    "RSI": 39.94,
     "RSI_Series": [
       38.52,
       37.61,
@@ -7381,9 +7381,9 @@
       28.91,
       29.56,
       32.74,
-      32.74
+      39.94
     ],
-    "WeeklyRSI": 29.89,
+    "WeeklyRSI": 31.19,
     "WeeklyRSI_Series": [
       54.26,
       47.9,
@@ -7414,28 +7414,28 @@
       34.36,
       35.91,
       32.4,
-      29.89
+      31.19
     ],
-    "DualOversold": "🎯",
+    "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 156.34,
+    "DayChangePct": 2.72,
+    "Pos52w": 7.9,
     "VolRatio": 1.75,
     "EPS_Growth": null,
     "Revenue_YoY": 3.9,
-    "BT_1M_Avg": NaN,
+    "BT_1M_Avg": 6.15,
     "BT_1M_Win": 68.0,
     "BT_3M_Avg": 20.02,
     "BT_3M_Win": 90.9,
     "BT_Events": 26,
-    "PER": 16.13416,
+    "PER": 15.712563,
     "PER(예상)": 75.540436,
     "PBR": 18.92736,
     "ROE": null,
-    "EPS": 9.69,
+    "EPS": 9.95,
     "EPS(예상)": 2.06962,
     "EarningsDate": "2026년 10월 27일"
   },
@@ -7443,7 +7443,7 @@
     "Ticker": "ADI",
     "Name": "Analog Devices, Inc.",
     "Sector": "Semiconductors",
-    "RSI": 51.93,
+    "RSI": 53.05,
     "RSI_Series": [
       36.16,
       48.44,
@@ -7474,9 +7474,9 @@
       40.06,
       45.29,
       51.93,
-      51.93
+      53.05
     ],
-    "WeeklyRSI": 48.21,
+    "WeeklyRSI": 49.09,
     "WeeklyRSI_Series": [
       72.09,
       67.12,
@@ -7507,15 +7507,15 @@
       43.8,
       44.73,
       42.6,
-      48.21
+      49.09
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 367.15,
+    "DayChangePct": 1.18,
+    "Pos52w": 55.1,
     "VolRatio": 1.97,
     "EPS_Growth": 112.5,
     "Revenue_YoY": 42.2,
@@ -7524,11 +7524,11 @@
     "BT_3M_Avg": 16.84,
     "BT_3M_Win": 87.5,
     "BT_Events": 8,
-    "PER": 35.959843,
+    "PER": 35.54211,
     "PER(예상)": 18.547771,
     "PBR": 5.22626,
     "ROE": 0.14758,
-    "EPS": 10.21,
+    "EPS": 10.33,
     "EPS(예상)": 19.79483,
     "EarningsDate": "2026년 11월 24일"
   },
@@ -7536,7 +7536,7 @@
     "Ticker": "BLK",
     "Name": "BlackRock, Inc.",
     "Sector": "Asset Management",
-    "RSI": 41.03,
+    "RSI": 44.83,
     "RSI_Series": [
       58.37,
       63.46,
@@ -7567,9 +7567,9 @@
       30.9,
       37.9,
       41.03,
-      41.03
+      44.83
     ],
-    "WeeklyRSI": 48.48,
+    "WeeklyRSI": 49.77,
     "WeeklyRSI_Series": [
       49.62,
       43.25,
@@ -7600,15 +7600,15 @@
       55.81,
       53.47,
       47.88,
-      48.48
+      49.77
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 1106.31,
+    "DayChangePct": 1.21,
+    "Pos52w": 58.2,
     "VolRatio": 2.71,
     "EPS_Growth": 25.4,
     "Revenue_YoY": 19.1,
@@ -7617,11 +7617,11 @@
     "BT_3M_Avg": 7.27,
     "BT_3M_Win": 61.9,
     "BT_Events": 21,
-    "PER": 25.18921,
+    "PER": 24.888865,
     "PER(예상)": 17.218582,
     "PBR": 2.942361,
     "ROE": 0.11607,
-    "EPS": 43.92,
+    "EPS": 44.45,
     "EPS(예상)": 64.25094,
     "EarningsDate": "2026년 10월 14일"
   },
@@ -7629,7 +7629,7 @@
     "Ticker": "TTE",
     "Name": "TotalEnergies SE",
     "Sector": "Oil & Gas Integrated",
-    "RSI": 34.71,
+    "RSI": 37.61,
     "RSI_Series": [
       41.47,
       42.15,
@@ -7660,9 +7660,9 @@
       26.89,
       26.59,
       34.71,
-      34.71
+      37.61
     ],
-    "WeeklyRSI": 43.01,
+    "WeeklyRSI": 43.76,
     "WeeklyRSI_Series": [
       59.42,
       61.05,
@@ -7693,15 +7693,15 @@
       48.56,
       50.57,
       44.05,
-      43.01
+      43.76
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 81.58,
+    "DayChangePct": 0.88,
+    "Pos52w": 57.8,
     "VolRatio": 1.17,
     "EPS_Growth": 123.2,
     "Revenue_YoY": 41.1,
@@ -7722,7 +7722,7 @@
     "Ticker": "DE",
     "Name": "Deere & Company",
     "Sector": "Farm & Heavy Construction Machinery",
-    "RSI": 40.2,
+    "RSI": 43.77,
     "RSI_Series": [
       55.89,
       62.38,
@@ -7753,9 +7753,9 @@
       38.28,
       36.31,
       40.2,
-      40.2
+      43.77
     ],
-    "WeeklyRSI": 46.94,
+    "WeeklyRSI": 48.23,
     "WeeklyRSI_Series": [
       48.55,
       56.21,
@@ -7786,18 +7786,18 @@
       53.44,
       55.65,
       49.19,
-      46.94
+      48.23
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 622.73,
+    "DayChangePct": 1.5,
+    "Pos52w": 62.5,
     "VolRatio": 1.22,
-    "EPS_Growth": -1.0,
-    "Revenue_YoY": -1.8,
+    "EPS_Growth": -0.9,
+    "Revenue_YoY": -2.3,
     "BT_1M_Avg": 11.36,
     "BT_1M_Win": 100.0,
     "BT_3M_Avg": 10.63,
@@ -7815,7 +7815,7 @@
     "Ticker": "RIO",
     "Name": "Rio Tinto Group",
     "Sector": "Other Industrial Metals & Mining",
-    "RSI": 43.48,
+    "RSI": 43.36,
     "RSI_Series": [
       37.94,
       46.65,
@@ -7846,9 +7846,9 @@
       37.21,
       36.65,
       43.48,
-      43.48
+      43.36
     ],
-    "WeeklyRSI": 37.04,
+    "WeeklyRSI": 36.99,
     "WeeklyRSI_Series": [
       71.6,
       61.38,
@@ -7879,20 +7879,20 @@
       35.0,
       40.07,
       39.03,
-      37.04
+      36.99
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.82,
+    "Price": 76.69,
+    "DayChangePct": -0.07,
+    "Pos52w": 11.3,
+    "VolRatio": 0.83,
     "EPS_Growth": 46.9,
     "Revenue_YoY": 15.5,
-    "BT_1M_Avg": NaN,
-    "BT_1M_Win": 63.6,
+    "BT_1M_Avg": 4.28,
+    "BT_1M_Win": 72.7,
     "BT_3M_Avg": -0.17,
     "BT_3M_Win": 50.0,
     "BT_Events": 12,
@@ -7908,7 +7908,7 @@
     "Ticker": "ANET",
     "Name": "Arista Networks, Inc.",
     "Sector": "Computer Hardware",
-    "RSI": 65.88,
+    "RSI": 68.21,
     "RSI_Series": [
       43.36,
       51.51,
@@ -7939,9 +7939,9 @@
       51.63,
       59.26,
       65.88,
-      65.88
+      68.21
     ],
-    "WeeklyRSI": 61.22,
+    "WeeklyRSI": 62.6,
     "WeeklyRSI_Series": [
       57.69,
       55.12,
@@ -7972,16 +7972,16 @@
       48.89,
       55.55,
       53.28,
-      61.22
+      62.6
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.9,
+    "Price": 226.2,
+    "DayChangePct": 2.97,
+    "Pos52w": 97.0,
+    "VolRatio": 1.94,
     "EPS_Growth": 82.1,
     "Revenue_YoY": 58.5,
     "BT_1M_Avg": 9.39,
@@ -7989,11 +7989,11 @@
     "BT_3M_Avg": 19.97,
     "BT_3M_Win": 87.5,
     "BT_Events": 8,
-    "PER": 60.64343,
+    "PER": 58.90625,
     "PER(예상)": 37.29147,
     "PBR": 17.37594,
     "ROE": 0.33519,
-    "EPS": 3.73,
+    "EPS": 3.84,
     "EPS(예상)": 6.06573,
     "EarningsDate": "2026년 11월 3일"
   },
@@ -8001,7 +8001,7 @@
     "Ticker": "NVO",
     "Name": "Novo Nordisk A/S",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 48.78,
+    "RSI": 39.53,
     "RSI_Series": [
       52.77,
       58.07,
@@ -8032,9 +8032,9 @@
       46.22,
       44.58,
       48.78,
-      48.78
+      39.53
     ],
-    "WeeklyRSI": 44.5,
+    "WeeklyRSI": 41.08,
     "WeeklyRSI_Series": [
       48.69,
       44.67,
@@ -8065,15 +8065,15 @@
       46.35,
       46.73,
       45.52,
-      44.5
+      41.08
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 38.49,
+    "DayChangePct": -4.28,
+    "Pos52w": 11.6,
     "VolRatio": 1.91,
     "EPS_Growth": -15.8,
     "Revenue_YoY": 5.6,
@@ -8094,7 +8094,7 @@
     "Ticker": "SCHW",
     "Name": "The Charles Schwab Corporation",
     "Sector": "Capital Markets",
-    "RSI": 49.99,
+    "RSI": 52.41,
     "RSI_Series": [
       44.08,
       48.23,
@@ -8125,9 +8125,9 @@
       40.34,
       41.82,
       49.99,
-      49.99
+      52.41
     ],
-    "WeeklyRSI": 44.48,
+    "WeeklyRSI": 45.78,
     "WeeklyRSI_Series": [
       39.68,
       42.72,
@@ -8158,16 +8158,16 @@
       46.12,
       40.97,
       41.76,
-      44.48
+      45.78
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.92,
+    "Price": 92.78,
+    "DayChangePct": 0.89,
+    "Pos52w": 28.9,
+    "VolRatio": 1.93,
     "EPS_Growth": 28.6,
     "Revenue_YoY": 16.9,
     "BT_1M_Avg": -0.57,
@@ -8175,19 +8175,19 @@
     "BT_3M_Avg": 10.13,
     "BT_3M_Win": 76.9,
     "BT_Events": 18,
-    "PER": 15.859829,
-    "PER(예상)": 11.971442,
+    "PER": 15.725423,
+    "PER(예상)": 12.003721,
     "PBR": 3.539195,
     "ROE": 0.21113001,
-    "EPS": 5.85,
-    "EPS(예상)": 7.75011,
+    "EPS": 5.9,
+    "EPS(예상)": 7.72927,
     "EarningsDate": "2027년 1월 21일"
   },
   {
     "Ticker": "UL",
     "Name": "Unilever PLC",
     "Sector": "Household & Personal Products",
-    "RSI": 42.53,
+    "RSI": 41.86,
     "RSI_Series": [
       55.0,
       57.0,
@@ -8218,9 +8218,9 @@
       48.08,
       44.45,
       42.53,
-      42.53
+      41.86
     ],
-    "WeeklyRSI": 50.24,
+    "WeeklyRSI": 49.87,
     "WeeklyRSI_Series": [
       36.46,
       37.21,
@@ -8251,15 +8251,15 @@
       57.06,
       57.69,
       54.41,
-      50.24
+      49.87
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 63.89,
+    "DayChangePct": -0.23,
+    "Pos52w": 45.2,
     "VolRatio": 1.49,
     "EPS_Growth": -5.6,
     "Revenue_YoY": 0.5,
@@ -8268,19 +8268,19 @@
     "BT_3M_Avg": 2.25,
     "BT_3M_Win": 52.9,
     "BT_Events": 17,
-    "PER": 12.907071,
-    "PER(예상)": 16.436794,
+    "PER": 12.933198,
+    "PER(예상)": 16.516418,
     "PBR": 7.5616255,
     "ROE": 0.31869,
-    "EPS": 4.95,
-    "EPS(예상)": 3.8870108,
+    "EPS": 4.94,
+    "EPS(예상)": 3.868272,
     "EarningsDate": "2027년 2월 11일"
   },
   {
     "Ticker": "TD",
     "Name": "The Toronto-Dominion Bank",
     "Sector": "Banks - Diversified",
-    "RSI": 31.09,
+    "RSI": 33.07,
     "RSI_Series": [
       49.1,
       53.64,
@@ -8311,9 +8311,9 @@
       27.66,
       27.53,
       31.09,
-      31.09
+      33.07
     ],
-    "WeeklyRSI": 39.43,
+    "WeeklyRSI": 39.91,
     "WeeklyRSI_Series": [
       82.42,
       81.03,
@@ -8344,16 +8344,16 @@
       50.1,
       45.05,
       40.88,
-      39.43
+      39.91
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "⚠️",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.9,
+    "Price": 107.59,
+    "DayChangePct": 0.48,
+    "Pos52w": 43.8,
+    "VolRatio": 1.11,
     "EPS_Growth": 34.2,
     "Revenue_YoY": 8.1,
     "BT_1M_Avg": 2.16,
@@ -8361,11 +8361,11 @@
     "BT_3M_Avg": 2.06,
     "BT_3M_Win": 60.0,
     "BT_Events": 17,
-    "PER": 15.047552,
+    "PER": 14.963838,
     "PER(예상)": 12.21488,
     "PBR": 2.0092897,
     "ROE": 0.13527,
-    "EPS": 7.15,
+    "EPS": 7.19,
     "EPS(예상)": 8.808109,
     "EarningsDate": "2027년 2월 25일"
   },
@@ -8373,7 +8373,7 @@
     "Ticker": "BUD",
     "Name": "Anheuser-Busch InBev SA/NV",
     "Sector": "Beverages - Brewers",
-    "RSI": 32.2,
+    "RSI": 33.89,
     "RSI_Series": [
       57.37,
       59.78,
@@ -8404,9 +8404,9 @@
       39.14,
       33.87,
       32.2,
-      32.2
+      33.89
     ],
-    "WeeklyRSI": 42.9,
+    "WeeklyRSI": 43.3,
     "WeeklyRSI_Series": [
       60.5,
       57.88,
@@ -8437,15 +8437,15 @@
       48.51,
       48.0,
       45.53,
-      42.9
+      43.3
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "⚠️",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 74.76,
+    "DayChangePct": 0.4,
+    "Pos52w": 51.0,
     "VolRatio": 0.79,
     "EPS_Growth": 52.5,
     "Revenue_YoY": 9.1,
@@ -8454,11 +8454,11 @@
     "BT_3M_Avg": 9.99,
     "BT_3M_Win": 70.0,
     "BT_Events": 11,
-    "PER": 15.195122,
+    "PER": 15.133603,
     "PER(예상)": 15.586593,
     "PBR": 9.439623,
     "ROE": null,
-    "EPS": 4.92,
+    "EPS": 4.94,
     "EPS(예상)": 4.79643,
     "EarningsDate": "2027년 2월 18일"
   },
@@ -8466,7 +8466,7 @@
     "Ticker": "SHOP",
     "Name": "Shopify Inc.",
     "Sector": "Software - Application",
-    "RSI": 63.0,
+    "RSI": 61.99,
     "RSI_Series": [
       42.76,
       45.43,
@@ -8497,9 +8497,9 @@
       64.99,
       64.73,
       63.0,
-      63.0
+      61.99
     ],
-    "WeeklyRSI": 59.35,
+    "WeeklyRSI": 59.06,
     "WeeklyRSI_Series": [
       47.11,
       43.67,
@@ -8530,15 +8530,15 @@
       50.44,
       50.39,
       57.61,
-      59.35
+      59.06
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 165.71,
+    "DayChangePct": -0.55,
+    "Pos52w": 82.5,
     "VolRatio": 1.88,
     "EPS_Growth": 79.5,
     "Revenue_YoY": 31.6,
@@ -8547,11 +8547,11 @@
     "BT_3M_Avg": 1.69,
     "BT_3M_Win": 56.2,
     "BT_Events": 17,
-    "PER": 101.66258,
+    "PER": 102.29013,
     "PER(예상)": 67.20144,
     "PBR": 16.719807,
     "ROE": 0.16833,
-    "EPS": 1.63,
+    "EPS": 1.62,
     "EPS(예상)": 2.46587,
     "EarningsDate": "2026년 11월 3일"
   },
@@ -8559,7 +8559,7 @@
     "Ticker": "UNP",
     "Name": "Union Pacific Corporation",
     "Sector": "Railroads",
-    "RSI": 35.75,
+    "RSI": 40.04,
     "RSI_Series": [
       47.05,
       53.44,
@@ -8590,9 +8590,9 @@
       34.04,
       31.34,
       35.75,
-      35.75
+      40.04
     ],
-    "WeeklyRSI": 47.12,
+    "WeeklyRSI": 48.38,
     "WeeklyRSI_Series": [
       59.13,
       64.08,
@@ -8623,28 +8623,28 @@
       56.13,
       57.8,
       50.38,
-      47.12
+      48.38
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 281.92,
+    "DayChangePct": 1.13,
+    "Pos52w": 64.5,
     "VolRatio": 1.77,
     "EPS_Growth": 15.9,
     "Revenue_YoY": 15.3,
     "BT_1M_Avg": 1.7,
     "BT_1M_Win": 63.6,
-    "BT_3M_Avg": NaN,
-    "BT_3M_Win": 90.9,
+    "BT_3M_Avg": 10.84,
+    "BT_3M_Win": 100.0,
     "BT_Events": 11,
-    "PER": 21.99064,
+    "PER": 21.753088,
     "PER(예상)": 19.507336,
     "PBR": 7.6085606,
     "ROE": 0.38747,
-    "EPS": 12.82,
+    "EPS": 12.96,
     "EPS(예상)": 14.452,
     "EarningsDate": "2026년 10월 22일"
   },
@@ -8652,7 +8652,7 @@
     "Ticker": "PFE",
     "Name": "Pfizer Inc.",
     "Sector": "Drug Manufacturers - General",
-    "RSI": 31.51,
+    "RSI": 30.29,
     "RSI_Series": [
       49.51,
       48.08,
@@ -8683,9 +8683,9 @@
       30.81,
       25.02,
       31.51,
-      31.51
+      30.29
     ],
-    "WeeklyRSI": 42.11,
+    "WeeklyRSI": 41.31,
     "WeeklyRSI_Series": [
       49.61,
       48.72,
@@ -8716,15 +8716,15 @@
       54.15,
       55.71,
       50.08,
-      42.11
+      41.31
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "⚠️",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 25.79,
+    "DayChangePct": -0.85,
+    "Pos52w": 27.7,
     "VolRatio": 2.74,
     "EPS_Growth": -9.7,
     "Revenue_YoY": -0.4,
@@ -8745,7 +8745,7 @@
     "Ticker": "UBER",
     "Name": "Uber Technologies, Inc.",
     "Sector": "Software - Application",
-    "RSI": 30.29,
+    "RSI": 35.17,
     "RSI_Series": [
       50.31,
       58.5,
@@ -8776,9 +8776,9 @@
       22.65,
       26.7,
       30.29,
-      30.29
+      35.17
     ],
-    "WeeklyRSI": 35.25,
+    "WeeklyRSI": 36.13,
     "WeeklyRSI_Series": [
       39.44,
       40.03,
@@ -8809,16 +8809,16 @@
       43.67,
       41.2,
       36.68,
-      35.25
+      36.13
     ],
     "DualOversold": "",
     "RSI_30이하": "",
-    "RSI_30초과_35이하": "⚠️",
+    "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.23,
+    "Price": 59.83,
+    "DayChangePct": 1.53,
+    "Pos52w": 11.5,
+    "VolRatio": 1.24,
     "EPS_Growth": -92.0,
     "Revenue_YoY": 9.6,
     "BT_1M_Avg": 5.13,
@@ -8838,7 +8838,7 @@
     "Ticker": "HON",
     "Name": "Honeywell International Inc.",
     "Sector": "Conglomerates",
-    "RSI": 46.1,
+    "RSI": 52.62,
     "RSI_Series": [
       53.72,
       62.09,
@@ -8869,9 +8869,9 @@
       41.02,
       39.88,
       46.1,
-      46.1
+      52.62
     ],
-    "WeeklyRSI": 48.95,
+    "WeeklyRSI": 52.6,
     "WeeklyRSI_Series": [
       61.26,
       46.65,
@@ -8902,16 +8902,16 @@
       53.68,
       55.78,
       52.76,
-      48.95
+      52.6
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 2.65,
+    "Price": 227.5,
+    "DayChangePct": 2.89,
+    "Pos52w": 48.2,
+    "VolRatio": 2.68,
     "EPS_Growth": -63.6,
     "Revenue_YoY": 1.3,
     "BT_1M_Avg": 4.29,
@@ -8931,7 +8931,7 @@
     "Ticker": "QCOM",
     "Name": "QUALCOMM Incorporated",
     "Sector": "Semiconductors",
-    "RSI": 53.45,
+    "RSI": 53.96,
     "RSI_Series": [
       44.29,
       48.5,
@@ -8962,9 +8962,9 @@
       37.45,
       46.49,
       53.45,
-      53.45
+      53.96
     ],
-    "WeeklyRSI": 49.05,
+    "WeeklyRSI": 49.3,
     "WeeklyRSI_Series": [
       76.11,
       62.1,
@@ -8995,15 +8995,15 @@
       51.84,
       46.83,
       45.12,
-      49.05
+      49.3
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 168.85,
+    "DayChangePct": 0.5,
+    "Pos52w": 34.0,
     "VolRatio": 1.97,
     "EPS_Growth": null,
     "Revenue_YoY": -8.4,
@@ -9024,7 +9024,7 @@
     "Ticker": "LMT",
     "Name": "Lockheed Martin Corporation",
     "Sector": "Aerospace & Defense",
-    "RSI": 43.14,
+    "RSI": 51.14,
     "RSI_Series": [
       46.5,
       52.73,
@@ -9055,9 +9055,9 @@
       44.52,
       41.03,
       43.14,
-      43.14
+      51.14
     ],
-    "WeeklyRSI": 51.81,
+    "WeeklyRSI": 54.58,
     "WeeklyRSI_Series": [
       44.17,
       42.79,
@@ -9088,16 +9088,16 @@
       56.29,
       58.78,
       56.07,
-      51.81
+      54.58
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.99,
+    "Price": 601.16,
+    "DayChangePct": 3.18,
+    "Pos52w": 58.1,
+    "VolRatio": 2.07,
     "EPS_Growth": 14.7,
     "Revenue_YoY": 11.3,
     "BT_1M_Avg": 2.82,
@@ -9105,11 +9105,11 @@
     "BT_3M_Avg": 6.38,
     "BT_3M_Win": 66.7,
     "BT_Events": 18,
-    "PER": 21.348011,
+    "PER": 20.693975,
     "PER(예상)": 18.034483,
     "PBR": 13.740171,
     "ROE": 0.8019,
-    "EPS": 28.16,
+    "EPS": 29.05,
     "EPS(예상)": 33.33392,
     "EarningsDate": "2026년 10월 22일"
   },
@@ -9117,7 +9117,7 @@
     "Ticker": "HDB",
     "Name": "HDFC Bank Limited",
     "Sector": "Banks - Regional",
-    "RSI": 63.58,
+    "RSI": 62.77,
     "RSI_Series": [
       70.29,
       73.58,
@@ -9148,9 +9148,9 @@
       66.83,
       61.91,
       63.58,
-      63.58
+      62.77
     ],
-    "WeeklyRSI": 65.18,
+    "WeeklyRSI": 64.97,
     "WeeklyRSI_Series": [
       29.23,
       28.38,
@@ -9181,16 +9181,16 @@
       64.74,
       65.04,
       64.8,
-      65.18
+      64.97
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 0.46,
+    "Price": 28.64,
+    "DayChangePct": -0.21,
+    "Pos52w": 47.4,
+    "VolRatio": 0.52,
     "EPS_Growth": 21.3,
     "Revenue_YoY": 80.8,
     "BT_1M_Avg": 0.07,
@@ -9210,7 +9210,7 @@
     "Ticker": "DHR",
     "Name": "Danaher Corporation",
     "Sector": "Diagnostics & Research",
-    "RSI": 56.77,
+    "RSI": 55.51,
     "RSI_Series": [
       53.5,
       57.8,
@@ -9241,9 +9241,9 @@
       42.57,
       53.89,
       56.77,
-      56.77
+      55.51
     ],
-    "WeeklyRSI": 59.04,
+    "WeeklyRSI": 58.64,
     "WeeklyRSI_Series": [
       43.47,
       44.47,
@@ -9274,16 +9274,16 @@
       58.35,
       60.0,
       53.67,
-      59.04
+      58.64
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
-    "VolRatio": 1.67,
+    "Price": 233.17,
+    "DayChangePct": -0.42,
+    "Pos52w": 88.2,
+    "VolRatio": 1.69,
     "EPS_Growth": 37.8,
     "Revenue_YoY": 8.3,
     "BT_1M_Avg": 1.14,
@@ -9291,11 +9291,11 @@
     "BT_3M_Avg": 2.66,
     "BT_3M_Win": 43.8,
     "BT_Events": 16,
-    "PER": 38.604305,
+    "PER": 38.797005,
     "PER(예상)": 25.033443,
     "PBR": 3.0587292,
     "ROE": 0.081920005,
-    "EPS": 6.04,
+    "EPS": 6.01,
     "EPS(예상)": 9.31434,
     "EarningsDate": "2026년 10월 21일"
   }

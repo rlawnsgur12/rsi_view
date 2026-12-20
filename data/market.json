@@ -2,33 +2,33 @@
   {
     "Ticker": "SPY",
     "Label": "S&P 500",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "RSI": 47.99,
-    "WeeklyRSI": 45.29
+    "Price": 727.39,
+    "DayChangePct": 1.15,
+    "RSI": 51.47,
+    "WeeklyRSI": 47.36
   },
   {
     "Ticker": "QQQ",
     "Label": "NASDAQ",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "RSI": 53.3,
-    "WeeklyRSI": 47.32
+    "Price": 677.9,
+    "DayChangePct": 1.57,
+    "RSI": 56.17,
+    "WeeklyRSI": 49.2
   },
   {
     "Ticker": "DIA",
     "Label": "DOW",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "RSI": 42.0,
-    "WeeklyRSI": 41.69
+    "Price": 495.34,
+    "DayChangePct": 1.04,
+    "RSI": 46.11,
+    "WeeklyRSI": 44.05
   },
   {
     "Ticker": "IWM",
     "Label": "Russell 2000",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "RSI": 44.79,
-    "WeeklyRSI": 42.63
+    "Price": 266.81,
+    "DayChangePct": 0.71,
+    "RSI": 47.17,
+    "WeeklyRSI": 43.85
   }
 ]
