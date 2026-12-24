@@ -3,9 +3,8 @@
     "Ticker": "NVDA",
     "Name": "NVIDIA",
     "Sector": "Technology",
-    "RSI": 46.23,
+    "RSI": 42.53,
     "RSI_Series": [
-      23.95,
       28.74,
       25.99,
       24.86,
@@ -34,9 +33,10 @@
       43.84,
       46.08,
       46.23,
-      46.23
+      42.53,
+      42.53
     ],
-    "WeeklyRSI": 36.63,
+    "WeeklyRSI": 35.18,
     "WeeklyRSI_Series": [
       56.2,
       56.24,
@@ -67,7 +67,7 @@
       33.31,
       31.14,
       36.55,
-      36.63
+      35.18
     ],
     "DualOversold": "",
     "RSI_30이하": "",
@@ -76,19 +76,19 @@
     "Price": NaN,
     "DayChangePct": NaN,
     "Pos52w": NaN,
-    "VolRatio": 0.65,
+    "VolRatio": 0.69,
     "EPS_Growth": 107.7,
     "Revenue_YoY": 103.2,
-    "BT_1M_Avg": -5.1,
-    "BT_1M_Win": 42.9,
-    "BT_3M_Avg": 20.06,
-    "BT_3M_Win": 60.0,
-    "BT_Events": 8,
-    "PER": 14.493017,
-    "PER(예상)": 8.117344,
-    "PBR": 12.1756,
+    "BT_1M_Avg": -6.34,
+    "BT_1M_Win": 33.3,
+    "BT_3M_Avg": 28.65,
+    "BT_3M_Win": 75.0,
+    "BT_Events": 7,
+    "PER": 15.856981,
+    "PER(예상)": 8.471084,
+    "PBR": 12.70619,
     "ROE": 1.17364,
-    "EPS": 9.31,
+    "EPS": 8.88,
     "EPS(예상)": 16.62243,
     "EarningsDate": "2026년 11월 17일"
   },
@@ -96,9 +96,8 @@
     "Ticker": "AAPL",
     "Name": "Apple",
     "Sector": "Technology",
-    "RSI": 49.38,
+    "RSI": 48.95,
     "RSI_Series": [
-      55.62,
       60.42,
       59.69,
       60.64,
@@ -127,9 +126,10 @@
       35.2,
       45.36,
       49.38,
-      49.38
+      48.95,
+      48.95
     ],
-    "WeeklyRSI": 56.31,
+    "WeeklyRSI": 56.12,
     "WeeklyRSI_Series": [
       69.42,
       58.49,
@@ -160,7 +160,7 @@
       58.5,
       54.96,
       54.53,
-      56.31
+      56.12
     ],
     "DualOversold": "",
     "RSI_30이하": "",
@@ -169,7 +169,7 @@
     "Price": NaN,
     "DayChangePct": NaN,
     "Pos52w": NaN,
-    "VolRatio": 0.69,
+    "VolRatio": 0.53,
     "EPS_Growth": 14.1,
     "Revenue_YoY": 11.7,
     "BT_1M_Avg": 3.25,
@@ -177,11 +177,11 @@
     "BT_3M_Avg": 2.55,
     "BT_3M_Win": 53.8,
     "BT_Events": 13,
-    "PER": 38.03341,
-    "PER(예상)": 32.30322,
-    "PBR": 44.281086,
+    "PER": 38.175026,
+    "PER(예상)": 32.387398,
+    "PBR": 44.396473,
     "ROE": 1.42257,
-    "EPS": 8.98,
+    "EPS": 8.97,
     "EPS(예상)": 10.57294,
     "EarningsDate": "2026년 11월 2일"
   },
@@ -189,9 +189,8 @@
     "Ticker": "MSFT",
     "Name": "Microsoft",
     "Sector": "Technology",
-    "RSI": 46.02,
+    "RSI": 46.08,
     "RSI_Series": [
-      52.3,
       47.68,
       48.44,
       48.82,
@@ -220,9 +219,10 @@
       37.1,
       43.16,
       46.02,
-      46.02
+      46.08,
+      46.08
     ],
-    "WeeklyRSI": 45.85,
+    "WeeklyRSI": 45.89,
     "WeeklyRSI_Series": [
       47.16,
       41.56,
@@ -253,7 +253,7 @@
       42.7,
       40.77,
       44.08,
-      45.85
+      45.89
     ],
     "DualOversold": "",
     "RSI_30이하": "",
@@ -262,7 +262,7 @@
     "Price": NaN,
     "DayChangePct": NaN,
     "Pos52w": NaN,
-    "VolRatio": 0.62,
+    "VolRatio": 0.43,
     "EPS_Growth": 32.3,
     "Revenue_YoY": 18.8,
     "BT_1M_Avg": 2.62,
@@ -270,12 +270,12 @@
     "BT_3M_Avg": 5.75,
     "BT_3M_Win": 50.0,
     "BT_Events": 14,
-    "PER": 23.951462,
-    "PER(예상)": 18.960278,
-    "PBR": 7.2439265,
+    "PER": 24.01931,
+    "PER(예상)": 18.995113,
+    "PBR": 7.2644467,
     "ROE": 0.34221,
     "EPS": 19.16,
-    "EPS(예상)": 24.20376,
+    "EPS(예상)": 24.22781,
     "EarningsDate": "2026년 10월 28일"
   }
 ]
