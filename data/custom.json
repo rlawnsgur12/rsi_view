@@ -3,7 +3,7 @@
     "Ticker": "NVDA",
     "Name": "NVIDIA",
     "Sector": "Technology",
-    "RSI": 46.68,
+    "RSI": 47.39,
     "RSI_Series": [
       25.99,
       24.86,
@@ -34,9 +34,9 @@
       46.23,
       42.53,
       46.68,
-      46.68
+      47.39
     ],
-    "WeeklyRSI": 36.46,
+    "WeeklyRSI": 36.79,
     "WeeklyRSI_Series": [
       56.2,
       56.24,
@@ -67,15 +67,15 @@
       33.31,
       31.14,
       36.55,
-      36.46
+      36.79
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 141.83,
+    "DayChangePct": 0.72,
+    "Pos52w": 18.8,
     "VolRatio": 0.42,
     "EPS_Growth": 107.7,
     "Revenue_YoY": 103.2,
@@ -96,7 +96,7 @@
     "Ticker": "AAPL",
     "Name": "Apple",
     "Sector": "Technology",
-    "RSI": 49.84,
+    "RSI": 53.05,
     "RSI_Series": [
       59.69,
       60.64,
@@ -127,9 +127,9 @@
       49.38,
       48.95,
       49.84,
-      49.84
+      53.05
     ],
-    "WeeklyRSI": 56.48,
+    "WeeklyRSI": 57.75,
     "WeeklyRSI_Series": [
       69.42,
       58.49,
@@ -160,15 +160,15 @@
       58.5,
       54.96,
       54.53,
-      56.48
+      57.75
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 345.67,
+    "DayChangePct": 0.95,
+    "Pos52w": 87.1,
     "VolRatio": 0.29,
     "EPS_Growth": 14.1,
     "Revenue_YoY": 11.7,
@@ -189,7 +189,7 @@
     "Ticker": "MSFT",
     "Name": "Microsoft",
     "Sector": "Technology",
-    "RSI": 46.69,
+    "RSI": 49.72,
     "RSI_Series": [
       48.44,
       48.82,
@@ -220,9 +220,9 @@
       46.02,
       46.08,
       46.69,
-      46.69
+      49.72
     ],
-    "WeeklyRSI": 46.22,
+    "WeeklyRSI": 47.81,
     "WeeklyRSI_Series": [
       47.16,
       41.56,
@@ -253,15 +253,15 @@
       42.7,
       40.77,
       44.08,
-      46.22
+      47.81
     ],
     "DualOversold": "",
     "RSI_30이하": "",
     "RSI_30초과_35이하": "",
     "최근7일내_RSI30이하": "🕐",
-    "Price": NaN,
-    "DayChangePct": NaN,
-    "Pos52w": NaN,
+    "Price": 466.63,
+    "DayChangePct": 1.4,
+    "Pos52w": 55.9,
     "VolRatio": 0.26,
     "EPS_Growth": 32.3,
     "Revenue_YoY": 18.8,
@@ -271,11 +271,11 @@
     "BT_3M_Win": 50.0,
     "BT_Events": 14,
     "PER": 24.354385,
-    "PER(예상)": 19.279236,
+    "PER(예상)": 19.2601,
     "PBR": 7.3657875,
     "ROE": 0.34221,
     "EPS": 19.16,
-    "EPS(예상)": 24.20376,
+    "EPS(예상)": 24.22781,
     "EarningsDate": "2026년 10월 28일"
   }
 ]
